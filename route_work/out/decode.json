@@ -1,0 +1,1014 @@
+{
+  "inputs_dir": "/workspace/data/vortex-route-inputs",
+  "captures": [
+    {
+      "stem": "repeat-A",
+      "image_shape": [
+        152,
+        216
+      ],
+      "clock": {
+        "photographed_pair": 7,
+        "clock_ticks": 75,
+        "time_between_pulses_s": 0.01875,
+        "exposure_order": 1
+      },
+      "clock_cells": [
+        {
+          "index": 1,
+          "x": 21,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 2,
+          "x": 32,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 3,
+          "x": 42,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 4,
+          "x": 53,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 5,
+          "x": 64,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 6,
+          "x": 75,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 7,
+          "x": 86,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 8,
+          "x": 97,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 9,
+          "x": 108,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 10,
+          "x": 118,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 11,
+          "x": 129,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 12,
+          "x": 140,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 13,
+          "x": 151,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 14,
+          "x": 162,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 15,
+          "x": 172,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 16,
+          "x": 183,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 17,
+          "x": 194,
+          "y": 7,
+          "bit": 1
+        }
+      ],
+      "gauge": {
+        "mm_per_px_median": 0.125,
+        "horizontal_spans_px": [
+          190.0,
+          190.0
+        ],
+        "vertical_spans_px": [
+          118.0,
+          118.0
+        ],
+        "points": [
+          [
+            12.0,
+            16.0
+          ],
+          [
+            202.0,
+            16.0
+          ],
+          [
+            12.0,
+            134.0
+          ],
+          [
+            202.0,
+            134.0
+          ]
+        ],
+        "skew_error": 0.0
+      },
+      "support": {
+        "shape": [
+          152,
+          216
+        ],
+        "unsupported_pixels": 0,
+        "mask_mode_original": "L",
+        "mask_min": 255,
+        "mask_max": 255
+      },
+      "sha256_photo": "d7e17a48785661ea9992fe15e4ac10fbd03a68d4f696cdc2b1b4b6cf3d0af249",
+      "sha256_mask": "7b7d3da9c8888aaa159d9bd15bc45eb1c166b789b857d517314c69175e84d268"
+    },
+    {
+      "stem": "repeat-B",
+      "image_shape": [
+        152,
+        216
+      ],
+      "clock": {
+        "photographed_pair": 7,
+        "clock_ticks": 75,
+        "time_between_pulses_s": 0.01875,
+        "exposure_order": 2
+      },
+      "clock_cells": [
+        {
+          "index": 1,
+          "x": 21,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 2,
+          "x": 32,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 3,
+          "x": 42,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 4,
+          "x": 53,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 5,
+          "x": 64,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 6,
+          "x": 75,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 7,
+          "x": 86,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 8,
+          "x": 97,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 9,
+          "x": 108,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 10,
+          "x": 118,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 11,
+          "x": 129,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 12,
+          "x": 140,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 13,
+          "x": 151,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 14,
+          "x": 162,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 15,
+          "x": 172,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 16,
+          "x": 183,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 17,
+          "x": 194,
+          "y": 7,
+          "bit": 1
+        }
+      ],
+      "gauge": {
+        "mm_per_px_median": 0.125,
+        "horizontal_spans_px": [
+          190.0,
+          190.0
+        ],
+        "vertical_spans_px": [
+          118.0,
+          118.0
+        ],
+        "points": [
+          [
+            12.0,
+            16.0
+          ],
+          [
+            202.0,
+            16.0
+          ],
+          [
+            12.0,
+            134.0
+          ],
+          [
+            202.0,
+            134.0
+          ]
+        ],
+        "skew_error": 0.0
+      },
+      "support": {
+        "shape": [
+          152,
+          216
+        ],
+        "unsupported_pixels": 0,
+        "mask_mode_original": "L",
+        "mask_min": 255,
+        "mask_max": 255
+      },
+      "sha256_photo": "4ff350da781b872354368ea50a35a54582ca71cc88a282569c412a81a7d6745a",
+      "sha256_mask": "7b7d3da9c8888aaa159d9bd15bc45eb1c166b789b857d517314c69175e84d268"
+    },
+    {
+      "stem": "shear-A",
+      "image_shape": [
+        152,
+        216
+      ],
+      "clock": {
+        "photographed_pair": 8,
+        "clock_ticks": 100,
+        "time_between_pulses_s": 0.025,
+        "exposure_order": 1
+      },
+      "clock_cells": [
+        {
+          "index": 1,
+          "x": 21,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 2,
+          "x": 32,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 3,
+          "x": 42,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 4,
+          "x": 53,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 5,
+          "x": 64,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 6,
+          "x": 75,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 7,
+          "x": 86,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 8,
+          "x": 97,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 9,
+          "x": 108,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 10,
+          "x": 118,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 11,
+          "x": 129,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 12,
+          "x": 140,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 13,
+          "x": 151,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 14,
+          "x": 162,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 15,
+          "x": 172,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 16,
+          "x": 183,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 17,
+          "x": 194,
+          "y": 7,
+          "bit": 1
+        }
+      ],
+      "gauge": {
+        "mm_per_px_median": 0.125,
+        "horizontal_spans_px": [
+          190.0,
+          190.0
+        ],
+        "vertical_spans_px": [
+          118.0,
+          118.0
+        ],
+        "points": [
+          [
+            12.0,
+            16.0
+          ],
+          [
+            202.0,
+            16.0
+          ],
+          [
+            12.0,
+            134.0
+          ],
+          [
+            202.0,
+            134.0
+          ]
+        ],
+        "skew_error": 0.0
+      },
+      "support": {
+        "shape": [
+          152,
+          216
+        ],
+        "unsupported_pixels": 0,
+        "mask_mode_original": "L",
+        "mask_min": 255,
+        "mask_max": 255
+      },
+      "sha256_photo": "d5eb6750bbd478247c221532ec2e199da5acb611e355721317e0c9007d30c255",
+      "sha256_mask": "7b7d3da9c8888aaa159d9bd15bc45eb1c166b789b857d517314c69175e84d268"
+    },
+    {
+      "stem": "shear-B",
+      "image_shape": [
+        152,
+        216
+      ],
+      "clock": {
+        "photographed_pair": 8,
+        "clock_ticks": 100,
+        "time_between_pulses_s": 0.025,
+        "exposure_order": 2
+      },
+      "clock_cells": [
+        {
+          "index": 1,
+          "x": 21,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 2,
+          "x": 32,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 3,
+          "x": 42,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 4,
+          "x": 53,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 5,
+          "x": 64,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 6,
+          "x": 75,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 7,
+          "x": 86,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 8,
+          "x": 97,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 9,
+          "x": 108,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 10,
+          "x": 118,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 11,
+          "x": 129,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 12,
+          "x": 140,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 13,
+          "x": 151,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 14,
+          "x": 162,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 15,
+          "x": 172,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 16,
+          "x": 183,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 17,
+          "x": 194,
+          "y": 7,
+          "bit": 1
+        }
+      ],
+      "gauge": {
+        "mm_per_px_median": 0.125,
+        "horizontal_spans_px": [
+          190.0,
+          190.0
+        ],
+        "vertical_spans_px": [
+          118.0,
+          118.0
+        ],
+        "points": [
+          [
+            12.0,
+            16.0
+          ],
+          [
+            202.0,
+            16.0
+          ],
+          [
+            12.0,
+            134.0
+          ],
+          [
+            202.0,
+            134.0
+          ]
+        ],
+        "skew_error": 0.0
+      },
+      "support": {
+        "shape": [
+          152,
+          216
+        ],
+        "unsupported_pixels": 0,
+        "mask_mode_original": "L",
+        "mask_min": 255,
+        "mask_max": 255
+      },
+      "sha256_photo": "cf73241e464e6f8977b967b4b087854b75722f9545be24ad2b8f6bd8d6f4e04b",
+      "sha256_mask": "7b7d3da9c8888aaa159d9bd15bc45eb1c166b789b857d517314c69175e84d268"
+    },
+    {
+      "stem": "vortex-thin-loss-B",
+      "image_shape": [
+        152,
+        216
+      ],
+      "clock": {
+        "photographed_pair": 3,
+        "clock_ticks": 100,
+        "time_between_pulses_s": 0.025,
+        "exposure_order": 2
+      },
+      "clock_cells": [
+        {
+          "index": 1,
+          "x": 21,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 2,
+          "x": 32,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 3,
+          "x": 42,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 4,
+          "x": 53,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 5,
+          "x": 64,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 6,
+          "x": 75,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 7,
+          "x": 86,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 8,
+          "x": 97,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 9,
+          "x": 108,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 10,
+          "x": 118,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 11,
+          "x": 129,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 12,
+          "x": 140,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 13,
+          "x": 151,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 14,
+          "x": 162,
+          "y": 7,
+          "bit": 0
+        },
+        {
+          "index": 15,
+          "x": 172,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 16,
+          "x": 183,
+          "y": 7,
+          "bit": 1
+        },
+        {
+          "index": 17,
+          "x": 194,
+          "y": 7,
+          "bit": 1
+        }
+      ],
+      "gauge": {
+        "mm_per_px_median": 0.125,
+        "horizontal_spans_px": [
+          190.0,
+          190.0
+        ],
+        "vertical_spans_px": [
+          118.0,
+          118.0
+        ],
+        "points": [
+          [
+            12.0,
+            16.0
+          ],
+          [
+            202.0,
+            16.0
+          ],
+          [
+            12.0,
+            134.0
+          ],
+          [
+            202.0,
+            134.0
+          ]
+        ],
+        "skew_error": 0.0
+      },
+      "support": {
+        "shape": [
+          152,
+          216
+        ],
+        "unsupported_pixels": 85,
+        "bbox_x": [
+          130,
+          130
+        ],
+        "bbox_y": [
+          35,
+          119
+        ],
+        "gap_columns_with_bad": [
+          130
+        ],
+        "gap_rows_with_bad": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119
+        ],
+        "max_col_bad_count": 85,
+        "max_row_bad_count": 1,
+        "mask_mode_original": "L",
+        "mask_min": 0,
+        "mask_max": 255,
+        "mask_dark_bbox_x": [
+          130,
+          130
+        ],
+        "mask_dark_bbox_y": [
+          35,
+          119
+        ],
+        "mask_dark_columns": [
+          130
+        ],
+        "mask_dark_col_counts": {
+          "130": 85
+        }
+      },
+      "sha256_photo": "aa9d0c6d48dd9045bc2b6ade27b88e7e3336f9364b16a803ac3e352fa11eb14d",
+      "sha256_mask": "eb3756d0f522c7ba0100e4668871cf670ba601e5626fec28cd6cbe5da98a5a13"
+    },
+    {
+      "stem": "builtin-Clocked-vortex-A",
+      "image_shape": [
+        152,
+        216
+      ],
+      "clock": {
+        "photographed_pair": 3,
+        "clock_ticks": 100,
+        "time_between_pulses_s": 0.025,
+        "exposure_order": 1
+      },
+      "gauge": {
+        "mm_per_px_median": 0.125,
+        "horizontal_spans_px": [
+          190.0,
+          190.0
+        ],
+        "vertical_spans_px": [
+          118.0,
+          118.0
+        ],
+        "points": [
+          [
+            12.0,
+            16.0
+          ],
+          [
+            202.0,
+            16.0
+          ],
+          [
+            12.0,
+            134.0
+          ],
+          [
+            202.0,
+            134.0
+          ]
+        ]
+      },
+      "support": {
+        "shape": [
+          152,
+          216
+        ],
+        "unsupported_pixels": 0
+      },
+      "builtin_name": "Clocked vortex · A"
+    },
+    {
+      "stem": "builtin-Clocked-vortex-B",
+      "image_shape": [
+        152,
+        216
+      ],
+      "clock": {
+        "photographed_pair": 3,
+        "clock_ticks": 100,
+        "time_between_pulses_s": 0.025,
+        "exposure_order": 2
+      },
+      "gauge": {
+        "mm_per_px_median": 0.125,
+        "horizontal_spans_px": [
+          190.0,
+          190.0
+        ],
+        "vertical_spans_px": [
+          118.0,
+          118.0
+        ],
+        "points": [
+          [
+            12.0,
+            16.0
+          ],
+          [
+            202.0,
+            16.0
+          ],
+          [
+            12.0,
+            134.0
+          ],
+          [
+            202.0,
+            134.0
+          ]
+        ]
+      },
+      "support": {
+        "shape": [
+          152,
+          216
+        ],
+        "unsupported_pixels": 0
+      },
+      "builtin_name": "Clocked vortex · B"
+    }
+  ]
+}

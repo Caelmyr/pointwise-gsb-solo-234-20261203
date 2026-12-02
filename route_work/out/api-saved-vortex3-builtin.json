@@ -1,0 +1,379 @@
+{
+  "id": "7f1d9120cfc9463c86ee4c6d06d712b2",
+  "workspace_id": "1056dedbfae54da8a7c329ae6f68e9bb",
+  "operation": "loop-circulation",
+  "title": "Read circulation along an outlined route",
+  "captures": [
+    "015c603ff1d843a69da3d5427e8cfc7e",
+    "9f5574f76d884bdc8e196d9390bf9ea7"
+  ],
+  "params": {
+    "bottom_px": 120,
+    "grid_stride_px": 14,
+    "left_px": 52,
+    "loop_sampling_px": 5,
+    "maximum_shift_px": 6,
+    "minimum_correlation": 0.58,
+    "minimum_pattern_contrast": 4.0,
+    "minimum_peak_gap": 0.1,
+    "minimum_support": 0.83,
+    "points": [
+      [
+        94,
+        63
+      ],
+      [
+        150,
+        63
+      ],
+      [
+        150,
+        91
+      ],
+      [
+        94,
+        91
+      ]
+    ],
+    "right_px": 179,
+    "ruler_height_mm": 14.75,
+    "ruler_width_mm": 23.75,
+    "top_px": 35,
+    "window_radius_px": 9
+  },
+  "report": {
+    "captures": [
+      {
+        "capture_time": "2026-12-02T08:00:00+00:00",
+        "id": "015c603ff1d843a69da3d5427e8cfc7e",
+        "name": "R-CO-06 Clocked-vortex-A builtin (visit 3 exposure A, 100 ticks, full support)"
+      },
+      {
+        "capture_time": "2026-12-02T08:00:00+00:00",
+        "id": "9f5574f76d884bdc8e196d9390bf9ea7",
+        "name": "R-CO-07 Clocked-vortex-B builtin (visit 3 exposure B, 100 ticks, full support)"
+      }
+    ],
+    "default_layer": "selection",
+    "eligibility": {
+      "eligible": true
+    },
+    "legend": "The integral follows the directed outline in the native plane. Missing path segments leave the complete loop integral unknown.",
+    "outline_stations": [
+      {
+        "edge": 1,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.9057038315887693,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 96.33333,
+        "source_y": 63.0
+      },
+      {
+        "edge": 1,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.9536917859376874,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 101.0,
+        "source_y": 63.0
+      },
+      {
+        "edge": 1,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.0016797402866056,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 105.66667,
+        "source_y": 63.0
+      },
+      {
+        "edge": 1,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.921959735416289,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 110.33333,
+        "source_y": 63.0
+      },
+      {
+        "edge": 1,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.7145314296690868,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 115.0,
+        "source_y": 63.0
+      },
+      {
+        "edge": 1,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.507103123921885,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 119.66667,
+        "source_y": 63.0
+      },
+      {
+        "edge": 1,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.517670473681884,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 124.33333,
+        "source_y": 63.0
+      },
+      {
+        "edge": 1,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.7462335242377904,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 129.0,
+        "source_y": 63.0
+      },
+      {
+        "edge": 1,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.9747965747936975,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 133.66667,
+        "source_y": 63.0
+      },
+      {
+        "edge": 1,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.0055052120872223,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 138.33333,
+        "source_y": 63.0
+      },
+      {
+        "edge": 1,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.8383595677269995,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 143.0,
+        "source_y": 63.0
+      },
+      {
+        "edge": 1,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.6712139233667764,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 147.66667,
+        "source_y": 63.0
+      },
+      {
+        "edge": 2,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 5.61323114645008,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 150.0,
+        "source_y": 65.33333
+      },
+      {
+        "edge": 2,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 5.694040528721308,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 150.0,
+        "source_y": 70.0
+      },
+      {
+        "edge": 2,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 5.7748499109925335,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 150.0,
+        "source_y": 74.66667
+      },
+      {
+        "edge": 2,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 5.817459097846867,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 150.0,
+        "source_y": 79.33333
+      },
+      {
+        "edge": 2,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 5.821868271895366,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 150.0,
+        "source_y": 84.0
+      },
+      {
+        "edge": 2,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 5.826277445943866,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 150.0,
+        "source_y": 88.66667
+      },
+      {
+        "edge": 3,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.3950180501620255,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 147.66667,
+        "source_y": 91.0
+      },
+      {
+        "edge": 3,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.379634471204546,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 143.0,
+        "source_y": 91.0
+      },
+      {
+        "edge": 3,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.3642508922470657,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 138.33333,
+        "source_y": 91.0
+      },
+      {
+        "edge": 3,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.322289492559898,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 133.66667,
+        "source_y": 91.0
+      },
+      {
+        "edge": 3,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.2537500923082145,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 129.0,
+        "source_y": 91.0
+      },
+      {
+        "edge": 3,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.1852106920565317,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 124.33333,
+        "source_y": 91.0
+      },
+      {
+        "edge": 3,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.074815652161741,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 119.66667,
+        "source_y": 91.0
+      },
+      {
+        "edge": 3,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.922564499501569,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 115.0,
+        "source_y": 91.0
+      },
+      {
+        "edge": 3,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.770313346841397,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 110.33333,
+        "source_y": 91.0
+      },
+      {
+        "edge": 3,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.7321856870866508,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 105.66667,
+        "source_y": 91.0
+      },
+      {
+        "edge": 3,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.8081813568328424,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 101.0,
+        "source_y": 91.0
+      },
+      {
+        "edge": 3,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 1.8841770265790336,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 96.33333,
+        "source_y": 91.0
+      },
+      {
+        "edge": 4,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.4660052244582134,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 94.0,
+        "source_y": 88.66667
+      },
+      {
+        "edge": 4,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.3883989157981644,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 94.0,
+        "source_y": 84.0
+      },
+      {
+        "edge": 4,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.310792607138116,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 94.0,
+        "source_y": 79.33333
+      },
+      {
+        "edge": 4,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.276362595686056,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 94.0,
+        "source_y": 74.66667
+      },
+      {
+        "edge": 4,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.285108733884582,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 94.0,
+        "source_y": 70.0
+      },
+      {
+        "edge": 4,
+        "measured": true,
+        "observed_circulation_mm2_per_s": 2.2938548720831085,
+        "physical_step_mm": 0.5833333333333334,
+        "source_x": 94.0,
+        "source_y": 65.33333
+      }
+    ],
+    "statistics": {
+      "complete_loop_circulation_mm2_per_s": 95.41908953315446,
+      "defined_segments": 36,
+      "measured_interval_s": 0.025,
+      "mm_per_native_pixel": 0.125,
+      "observed_partial_circulation_mm2_per_s": 95.41908953315446,
+      "photographed_pair": 3,
+      "supported_segments": 36
+    },
+    "title": "Read circulation along an outlined route",
+    "unit": "mm²/s"
+  },
+  "array_hash": "9dcee2ecaac818309ecbe55696e23a0b4f1f63ed4f288170006e4adaed0317f2",
+  "created_at": "2026-12-02T15:55:48+00:00",
+  "source": [
+    {
+      "frame_hash": "005f568d91cbe2b6396009e3e9189cd72ea92056501fa325d975e13e8457315a",
+      "id": "015c603ff1d843a69da3d5427e8cfc7e",
+      "measurement_hash": "805c56c1e6c3ed82ed7ceb20369fbf5269b2650d1330a5c925c1c86ced478a90"
+    },
+    {
+      "frame_hash": "dae5e6d93285e089af8b60c293321caaa731d52b7b288d9e375e358dd483fff7",
+      "id": "9f5574f76d884bdc8e196d9390bf9ea7",
+      "measurement_hash": "56dce08ee9d9067b5c81d5fe9ff4361f07ff9707b2687556ab5fd6b5d49d5c68"
+    }
+  ],
+  "fingerprint": "9fa4714975e120969d8f28e8280d5a47759205904ca5fbed065097617e72c1aa"
+}

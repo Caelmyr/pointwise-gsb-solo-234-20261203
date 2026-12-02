@@ -1,0 +1,15 @@
+health ok
+workspace 1056dedbfae54da8a7c329ae6f68e9bb 涡核巡线交接 R-CO · Clocked vortex 固定站图 (gsb_solo_234_1)
+uploaded repeat-A    -> 82f2acbdbd194eb69c556807aa480313 valid=1.0 sha=d7e17a487856
+uploaded repeat-B    -> cc926c83fa3a43edbc3393536df97abb valid=1.0 sha=4ff350da781b
+uploaded shear-A     -> d67dee2a0dea4e08854dbc7fe0c847d9 valid=1.0 sha=d5eb6750bbd4
+uploaded shear-B     -> 433ea888ada64402ab165815e138fae8 valid=1.0 sha=cf73241e464e
+uploaded thinloss-B  -> 7c120f60195140b0a6bb05d333f1f35c valid=0.99741 sha=aa9d0c6d48dd
+uploaded vortex3-A   -> 015c603ff1d843a69da3d5427e8cfc7e valid=1.0 sha=6aeb389c1180
+uploaded vortex3-B   -> 9f5574f76d884bdc8e196d9390bf9ea7 valid=1.0 sha=aa9d0c6d48dd
+saved vortex3-builtin  rid=7f1d9120cfc9463c86ee4c6d06d712b2 Gamma=95.41908953315446 supported=36/36 reproduce=True review=verified/True plate=yes
+saved repeat7-return   rid=7c03728188674e0984c86e4ecb8d630e Gamma=88.43433217133665 supported=36/36 reproduce=True review=verified/True plate=yes
+saved shear8-control   rid=9699103c19c64325b91bbae24ec127db Gamma=87.43474937494639 supported=36/36 reproduce=True review=note/True plate=yes
+saved thinloss3-gap    rid=36bba966c45e41be8b91d74df3cefb7f Gamma=None supported=34/36 reproduce=True review=note/True plate=yes
+wrote /workspace/route_work/out/api-manifest.json
+OPEN http://127.0.0.1:20637 workspace 1056dedbfae54da8a7c329ae6f68e9bb

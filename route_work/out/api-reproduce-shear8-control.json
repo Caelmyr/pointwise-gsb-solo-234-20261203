@@ -1,0 +1,32 @@
+{
+  "match": true,
+  "report_match": true,
+  "current_report_hash": "ecce283e589db21039bf2f310db42ba42b839c7482a53e93e5876460012b1617",
+  "stored_report_hash": "ecce283e589db21039bf2f310db42ba42b839c7482a53e93e5876460012b1617",
+  "compared_planes": [
+    {
+      "plane": "main",
+      "match": true,
+      "size": [
+        152,
+        216
+      ]
+    },
+    {
+      "plane": "selection",
+      "match": true,
+      "size": [
+        152,
+        216
+      ]
+    },
+    {
+      "plane": "support",
+      "match": true,
+      "size": [
+        152,
+        216
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "vortex3-builtin": {
+    "u_slope_mm_s_per_px_y": -0.23481,
+    "u_intercept": -0.0888,
+    "v_slope_mm_s_per_px_x": 0.2328,
+    "v_intercept": -0.0212,
+    "pixel_coeff_u": 0.04696,
+    "pixel_coeff_v": 0.04656,
+    "interval_s": 0.025,
+    "mm_per_px": 0.125
+  },
+  "repeat7-return": {
+    "u_slope_mm_s_per_px_y": -0.23068,
+    "u_intercept": -0.1088,
+    "v_slope_mm_s_per_px_x": 0.23489,
+    "v_intercept": -0.0217,
+    "pixel_coeff_u": 0.0346,
+    "pixel_coeff_v": 0.03523,
+    "interval_s": 0.01875,
+    "mm_per_px": 0.125
+  },
+  "shear8-control": {
+    "u_slope_mm_s_per_px_y": -0.46652,
+    "u_intercept": -0.8866,
+    "v_slope_mm_s_per_px_x": 0.00085,
+    "v_intercept": 10.8809,
+    "pixel_coeff_u": 0.0933,
+    "pixel_coeff_v": 0.00017,
+    "interval_s": 0.025,
+    "mm_per_px": 0.125
+  },
+  "thinloss3-gap": {
+    "u_slope_mm_s_per_px_y": -0.23497,
+    "u_intercept": -0.0893,
+    "v_slope_mm_s_per_px_x": 0.23286,
+    "v_intercept": -0.0196,
+    "pixel_coeff_u": 0.04699,
+    "pixel_coeff_v": 0.04657,
+    "interval_s": 0.025,
+    "mm_per_px": 0.125
+  }
+}

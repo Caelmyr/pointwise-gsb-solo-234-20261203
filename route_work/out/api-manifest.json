@@ -1,0 +1,158 @@
+{
+  "base": "http://127.0.0.1:20637",
+  "workspace_id": "1056dedbfae54da8a7c329ae6f68e9bb",
+  "workspace_title": "涡核巡线交接 R-CO · Clocked vortex 固定站图 (gsb_solo_234_1)",
+  "workspace_url": "http://127.0.0.1:20637/",
+  "captures": {
+    "repeat-A": "82f2acbdbd194eb69c556807aa480313",
+    "repeat-B": "cc926c83fa3a43edbc3393536df97abb",
+    "shear-A": "d67dee2a0dea4e08854dbc7fe0c847d9",
+    "shear-B": "433ea888ada64402ab165815e138fae8",
+    "thinloss-B": "7c120f60195140b0a6bb05d333f1f35c",
+    "vortex3-A": "015c603ff1d843a69da3d5427e8cfc7e",
+    "vortex3-B": "9f5574f76d884bdc8e196d9390bf9ea7"
+  },
+  "route_params": {
+    "left_px": 52,
+    "right_px": 179,
+    "top_px": 35,
+    "bottom_px": 120,
+    "grid_stride_px": 14,
+    "loop_sampling_px": 5,
+    "ruler_width_mm": 23.75,
+    "ruler_height_mm": 14.75,
+    "window_radius_px": 9,
+    "maximum_shift_px": 6,
+    "minimum_support": 0.83,
+    "minimum_correlation": 0.58,
+    "minimum_peak_gap": 0.1,
+    "minimum_pattern_contrast": 4.0,
+    "points": [
+      [
+        94,
+        63
+      ],
+      [
+        150,
+        63
+      ],
+      [
+        150,
+        91
+      ],
+      [
+        94,
+        91
+      ]
+    ]
+  },
+  "results": [
+    {
+      "key": "vortex3-builtin",
+      "result_id": "7f1d9120cfc9463c86ee4c6d06d712b2",
+      "capture_ids": [
+        "015c603ff1d843a69da3d5427e8cfc7e",
+        "9f5574f76d884bdc8e196d9390bf9ea7"
+      ],
+      "review_status": "verified",
+      "review_record_ok": true,
+      "statistics": {
+        "complete_loop_circulation_mm2_per_s": 95.41908953315446,
+        "defined_segments": 36,
+        "measured_interval_s": 0.025,
+        "mm_per_native_pixel": 0.125,
+        "observed_partial_circulation_mm2_per_s": 95.41908953315446,
+        "photographed_pair": 3,
+        "supported_segments": 36
+      },
+      "eligibility": {
+        "eligible": true
+      },
+      "decision": null,
+      "reproduce_match": true,
+      "reproduce_report_match": true,
+      "plate": "/workspace/data/vortex-route-output/pulseflow-RCO-vortex3-builtin-plate.png"
+    },
+    {
+      "key": "repeat7-return",
+      "result_id": "7c03728188674e0984c86e4ecb8d630e",
+      "capture_ids": [
+        "82f2acbdbd194eb69c556807aa480313",
+        "cc926c83fa3a43edbc3393536df97abb"
+      ],
+      "review_status": "verified",
+      "review_record_ok": true,
+      "statistics": {
+        "complete_loop_circulation_mm2_per_s": 88.43433217133665,
+        "defined_segments": 36,
+        "measured_interval_s": 0.01875,
+        "mm_per_native_pixel": 0.125,
+        "observed_partial_circulation_mm2_per_s": 88.43433217133665,
+        "photographed_pair": 7,
+        "supported_segments": 36
+      },
+      "eligibility": {
+        "eligible": true
+      },
+      "decision": null,
+      "reproduce_match": true,
+      "reproduce_report_match": true,
+      "plate": "/workspace/data/vortex-route-output/pulseflow-RCO-repeat7-return-plate.png"
+    },
+    {
+      "key": "shear8-control",
+      "result_id": "9699103c19c64325b91bbae24ec127db",
+      "capture_ids": [
+        "d67dee2a0dea4e08854dbc7fe0c847d9",
+        "433ea888ada64402ab165815e138fae8"
+      ],
+      "review_status": "note",
+      "review_record_ok": true,
+      "statistics": {
+        "complete_loop_circulation_mm2_per_s": 87.43474937494639,
+        "defined_segments": 36,
+        "measured_interval_s": 0.025,
+        "mm_per_native_pixel": 0.125,
+        "observed_partial_circulation_mm2_per_s": 87.43474937494639,
+        "photographed_pair": 8,
+        "supported_segments": 36
+      },
+      "eligibility": {
+        "eligible": true
+      },
+      "decision": null,
+      "reproduce_match": true,
+      "reproduce_report_match": true,
+      "plate": "/workspace/data/vortex-route-output/pulseflow-RCO-shear8-control-plate.png"
+    },
+    {
+      "key": "thinloss3-gap",
+      "result_id": "36bba966c45e41be8b91d74df3cefb7f",
+      "capture_ids": [
+        "015c603ff1d843a69da3d5427e8cfc7e",
+        "7c120f60195140b0a6bb05d333f1f35c"
+      ],
+      "review_status": "note",
+      "review_record_ok": true,
+      "statistics": {
+        "complete_loop_circulation_mm2_per_s": null,
+        "defined_segments": 36,
+        "measured_interval_s": 0.025,
+        "mm_per_native_pixel": 0.125,
+        "observed_partial_circulation_mm2_per_s": 91.1895125522238,
+        "photographed_pair": 3,
+        "supported_segments": 34
+      },
+      "eligibility": {
+        "eligible": false
+      },
+      "decision": {
+        "reason": "The saved optical evidence does not meet this operation’s measurement requirements.",
+        "usable": false
+      },
+      "reproduce_match": true,
+      "reproduce_report_match": true,
+      "plate": "/workspace/data/vortex-route-output/pulseflow-RCO-thinloss3-gap-plate.png"
+    }
+  ]
+}

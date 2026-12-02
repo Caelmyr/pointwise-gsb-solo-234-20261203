@@ -1,0 +1,237 @@
+{
+  "workspace": "b731a4e493634336b3144b713f3f13b3",
+  "result_ids": {
+    "timing-card": "912b421fc1cc487bbb456825f3801d2d",
+    "native-vector": "550f36d283c54a71a44b7c9b84e4318c",
+    "velocity-field": "c2c4e79daf10454da36c0ef7051fb9d1",
+    "section-flux": "d417f6bdcad848b79d68682ef139b74b",
+    "field-repeat": "ff720b834bab4d1fba42c10965e334e8"
+  },
+  "measurements": {
+    "timing-card": {
+      "clock_ticks": 100,
+      "exposure_order": 1,
+      "photographed_pair": 1,
+      "time_between_pulses_s": 0.025
+    },
+    "camera-gauge": {
+      "mm_per_native_pixel": 0.125,
+      "perspective_disagreement": 0.0,
+      "upper_span_px": 190.0,
+      "lower_span_px": 190.0,
+      "left_span_px": 118.0,
+      "right_span_px": 118.0
+    },
+    "pair-support": {
+      "photographed_pair": 4,
+      "measured_interval_s": 0.025,
+      "mm_per_native_pixel": 0.125,
+      "expected_pixels": 14787,
+      "common": 14031,
+      "first_only": 756,
+      "second_only": 0,
+      "neither": 0
+    },
+    "native-vector": {
+      "measured_interval_s": 0.025,
+      "mm_per_native_pixel": 0.125,
+      "photographed_pair": 1,
+      "qualified": true,
+      "status": "measured",
+      "u_mm_per_s": 20.11394461163377,
+      "v_mm_per_s": -0.006709402048313443
+    },
+    "velocity-field": {
+      "accepted_fraction": 1.0,
+      "ambiguous_or_missing": 0,
+      "expected_sites": 84,
+      "maximum_speed_mm_per_s": 20.196725929640152,
+      "measured_interval_s": 0.025,
+      "mm_per_native_pixel": 0.125,
+      "observed_vectors": 84,
+      "photographed_pair": 1
+    },
+    "channel-profile": {
+      "photographed_pair": 1,
+      "measured_interval_s": 0.025,
+      "mm_per_native_pixel": 0.125,
+      "section_column_px": 101,
+      "actual_sites": 6,
+      "qualified_sites": 6,
+      "minimum_forward_mm_per_s": -15.03248061322504,
+      "maximum_forward_mm_per_s": 20.021261068700255
+    },
+    "section-flux": {
+      "measured_interval_s": 0.025,
+      "mm_per_native_pixel": 0.125,
+      "observed_width_mm": 10.5,
+      "photographed_pair": 1,
+      "rows": [
+        36,
+        120
+      ],
+      "sampled_forward_mm2_per_s": 104.70459988532495,
+      "sampled_reverse_mm2_per_s": -78.68605538151732,
+      "section_column_px": 101,
+      "section_net_mm2_per_s": 26.018544503807632,
+      "section_width_mm": 10.5,
+      "unmeasured_width_mm": 0.0
+    },
+    "reverse-regions": {
+      "photographed_pair": 1,
+      "measured_interval_s": 0.025,
+      "mm_per_native_pixel": 0.125,
+      "observed_reverse_clusters": 1,
+      "accepted_reverse_stations": 36,
+      "unqualified_measurements": 0
+    },
+    "local-rotation": {
+      "photographed_pair": 3,
+      "measured_interval_s": 0.025,
+      "mm_per_native_pixel": 0.125,
+      "qualified_gradients": 50,
+      "unavailable_gradients": 34,
+      "minimum_rate_per_s": 3.0646160706410184,
+      "maximum_rate_per_s": 4.271454903832291
+    },
+    "field-repeat": {
+      "agreed_stations": 30,
+      "changed_stations": 0,
+      "common_vector_fraction": 1.0,
+      "independent_return_pair": 2,
+      "missing_stations": 0,
+      "original_pulse_seconds": 0.025,
+      "outcome": "agrees",
+      "reference_pair": 1,
+      "return_pulse_seconds": 0.01875
+    }
+  },
+  "sample_captures": {
+    "Opposed channel shear": [
+      "9bd5b33f801e4d75ace568a0ec45ad65",
+      "88128615a7174d5481a945b55f0662df"
+    ],
+    "Earlier close pulse": [
+      "dbc6884e5a654553ac0e1a5c97cfa744",
+      "60a815ee26fc4962b2f1fe716943f5b6"
+    ],
+    "Clocked vortex": [
+      "4d0a94955110412f952588d1968c6545",
+      "d3f6b1187d21461aaef6f922fab3c28f"
+    ],
+    "Independent covered return": [
+      "c5086ce344824218800a05d569f477fc",
+      "462ed9e9a5ab46ce83e36364eb4f4770"
+    ],
+    "Independent changed return": [
+      "57aef49a1ae44ff5a2abc85e3ffaf293",
+      "938e3d8571964a3dba2fc07c5eff8183"
+    ],
+    "Periodic tracer pattern": [
+      "d513bbccd06a466e8e6ca13718deabb4",
+      "bad2d3c4eb754a4ba70e1e8d6dfe8668"
+    ]
+  },
+  "negatives": {
+    "changed_repeat": {
+      "reference_pair": 1,
+      "independent_return_pair": 5,
+      "original_pulse_seconds": 0.025,
+      "return_pulse_seconds": 0.025,
+      "common_vector_fraction": 1.0,
+      "agreed_stations": 0,
+      "changed_stations": 30,
+      "missing_stations": 0,
+      "outcome": "changed"
+    },
+    "wrong_timing_pair": {
+      "error": "Pair a native first exposure with its second exposure at the same filmed timing and visit."
+    },
+    "mask_gap": {
+      "native_x": 135,
+      "native_y": 40,
+      "source_x0": 126,
+      "source_y0": 31,
+      "source_x1_exclusive": 145,
+      "source_y1_exclusive": 50,
+      "status": "missing original support",
+      "best_common_support": 0.10526315789473684,
+      "qualified": false
+    },
+    "ambiguous_periodic": {
+      "native_x": 104,
+      "native_y": 66,
+      "source_x0": 95,
+      "source_y0": 57,
+      "source_x1_exclusive": 114,
+      "source_y1_exclusive": 76,
+      "status": "ambiguous alternate",
+      "qualified": false,
+      "integer_dx_px": -2,
+      "integer_dy_px": 0,
+      "correlation": 0.9999999999999999,
+      "remote_peak": 0.9999999999999999,
+      "peak_gap": 0.0,
+      "best_common_support": 1.0,
+      "remote_dx_px": -6,
+      "remote_dy_px": -4
+    },
+    "unresolved_flux": {
+      "photographed_pair": 4,
+      "measured_interval_s": 0.025,
+      "mm_per_native_pixel": 0.125,
+      "section_column_px": 135,
+      "section_width_mm": 10.5,
+      "observed_width_mm": 7.0,
+      "unmeasured_width_mm": 3.5,
+      "sampled_forward_mm2_per_s": 35.11306527192976,
+      "sampled_reverse_mm2_per_s": -78.91561756213588,
+      "section_net_mm2_per_s": null,
+      "rows": [
+        36,
+        120
+      ]
+    }
+  },
+  "transport_extras": {
+    "supported_path": {
+      "photographed_pair": 1,
+      "measured_interval_s": 0.025,
+      "mm_per_native_pixel": 0.125,
+      "recorded_stations": 38,
+      "native_supported_path_mm": 13.875004785874903,
+      "stopped_because": "missing four supporting vector stations"
+    },
+    "closed_outline": {
+      "photographed_pair": 3,
+      "measured_interval_s": 0.025,
+      "mm_per_native_pixel": 0.125,
+      "defined_segments": 58,
+      "supported_segments": 58,
+      "observed_partial_circulation_mm2_per_s": 271.8649997772629,
+      "complete_loop_circulation_mm2_per_s": 271.8649997772629
+    },
+    "two_sections": {
+      "photographed_pair": 1,
+      "measured_interval_s": 0.025,
+      "mm_per_native_pixel": 0.125,
+      "detector_separation_mm": 10.25,
+      "unsupported_strip_width_mm": 0.0,
+      "common_strip_upstream_mm2_per_s": 26.55099511607241,
+      "common_strip_downstream_mm2_per_s": 25.77864213227449,
+      "total_net_change_mm2_per_s": -0.7723529837979193,
+      "allowed_measured_difference_mm2_per_s": 6.0,
+      "conclusion": "consistent"
+    }
+  },
+  "download_sha256": {
+    "velocity-field": "6f9c17728d1447aef07f94111d6581ef24f69ca14f9b4f9f64314cfd6ab61880",
+    "section-flux": "b78bbe48b610753af5342ee76521dc00d124c25dd2d369576acbfbb5481bfa78"
+  },
+  "source_bytes_sha256": {
+    "photo": "1ca8fb3b991d766bb9afd53074d813ffa306265269a477242b7c7e38d32de0c5",
+    "mask": "7b7d3da9c8888aaa159d9bd15bc45eb1c166b789b857d517314c69175e84d268"
+  },
+  "exchange_sha256": "a5c2b5a39d241fa97846077a181d1d7d39dd9e84df0ec9623b21155a69337a8f",
+  "archive_members": 24
+}

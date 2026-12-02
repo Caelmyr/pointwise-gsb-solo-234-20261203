@@ -1,0 +1,89 @@
+{
+  "statistics": {
+    "photographed_pair": 3,
+    "measured_interval_s": 0.025,
+    "mm_per_native_pixel": 0.125,
+    "defined_segments": 24,
+    "supported_segments": 24,
+    "observed_partial_circulation_mm2_per_s": 49.270438935516204,
+    "complete_loop_circulation_mm2_per_s": 49.270438935516204
+  },
+  "audit_summary": {
+    "turn": 360.0,
+    "flags": {
+      "turn_at_or_over_90": [],
+      "speed_below_1": [],
+      "missing_evidence": []
+    }
+  },
+  "edge_table": [
+    {
+      "edge_index": 1,
+      "from": [
+        94,
+        63
+      ],
+      "to": [
+        122,
+        63
+      ],
+      "probes": 6,
+      "supported_probes": 6,
+      "circulation_mm2_per_s": 10.8907,
+      "min_speed_mm_per_s": 3.348,
+      "max_abs_direction_link_deg": 23.029,
+      "failing_probes": []
+    },
+    {
+      "edge_index": 2,
+      "from": [
+        122,
+        63
+      ],
+      "to": [
+        122,
+        91
+      ],
+      "probes": 6,
+      "supported_probes": 6,
+      "circulation_mm2_per_s": 13.1581,
+      "min_speed_mm_per_s": 3.792,
+      "max_abs_direction_link_deg": 17.909,
+      "failing_probes": []
+    },
+    {
+      "edge_index": 3,
+      "from": [
+        122,
+        91
+      ],
+      "to": [
+        94,
+        91
+      ],
+      "probes": 6,
+      "supported_probes": 6,
+      "circulation_mm2_per_s": 11.201,
+      "min_speed_mm_per_s": 2.986,
+      "max_abs_direction_link_deg": 25.547,
+      "failing_probes": []
+    },
+    {
+      "edge_index": 4,
+      "from": [
+        94,
+        91
+      ],
+      "to": [
+        94,
+        63
+      ],
+      "probes": 6,
+      "supported_probes": 6,
+      "circulation_mm2_per_s": 14.0205,
+      "min_speed_mm_per_s": 3.962,
+      "max_abs_direction_link_deg": 17.212,
+      "failing_probes": []
+    }
+  ]
+}
