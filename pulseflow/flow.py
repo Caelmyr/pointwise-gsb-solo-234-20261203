@@ -125,7 +125,7 @@ def local_rotation(first,second,options):
     return {"statistics":pair.observations()|{"qualified_gradients":len(rates),"unavailable_gradients":len(derivatives)-len(rates),
             "minimum_rate_per_s":min(rates,default=None),"maximum_rate_per_s":max(rates,default=None)},
             "rotation_stations":derivatives,"eligibility":{"eligible":bool(rates)},
-            "legend":"Signed planar curl uses native x right and native y down. Each value needs a measured centre and all four neighbouring measured vectors."}, \
+            "legend":"Signed planar curl uses native x right and native y down. Each value needs a measured centre and all four neighbouring measured vectors. The two calibrated drives at station (108,77) leave nearly the same curl; use the companion Material-line dye test sheet (operation material-line) on the same original pair to certify rigid rotation against material lengthening or shortening."}, \
             placed_plane(pair.shape,derivatives,"angular_rate_per_s")
 
 

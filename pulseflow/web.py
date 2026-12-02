@@ -17,6 +17,7 @@ from .export import capture_uploads, encoded_csv, fields_for, graphic, grid_csv
 from .frame import Scene, from_upload
 from .fieldreport import field_sheets
 from .intake import commit_capture_batch, example_manifest, stage_capture_batch
+from .material_line import material_line_plate
 from .restore import create_restored_survey, receipt
 from .survey_index import GROUPS, REVIEW_OPTIONS, event_timeline, search_saved
 from .operations import TOOLS, compute, known_operation, reproduce
@@ -291,6 +292,16 @@ def create_app(data_root=None):
         first = store.load_frame(sources[0])
         plate = velocity_plate(first, result.report)
         return download(plate, "image/png", result.operation + "-velocity-plate.png")
+
+    @app.get("/api/results/<result_id>/material-plate.png")
+    def evidence_material_plate(result_id):
+        result = store.find_result(result_id)
+        if result.report.get("sheet_kind") != "material-line-sheet-v1":
+            raise MissingRecord("This finding is not a material-line dye test sheet.")
+        sources = store.verify_result_sources(result)
+        frames = [store.load_frame(handle) for handle in sources[:2]]
+        plate = material_line_plate(frames, result.report)
+        return download(plate, "image/png", result.operation + "-material-line-plate.png")
 
     @app.post("/api/workspaces/<workspace_id>/exchange")
     def exchange_create(workspace_id):

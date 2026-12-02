@@ -5,7 +5,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from . import circuit, colour, colour_change, cover, contours, field, flow, lineaments, native_check, optical_quality, quality, reflectance, registration, render, scale, texture, timing, transects
+from . import circuit, colour, colour_change, cover, contours, field, flow, lineaments, material_line, native_check, optical_quality, quality, reflectance, registration, render, scale, texture, timing, transects
 from .store import hash_data, json_text
 from .values import InputError, mapping, record_id, sequence
 
@@ -63,6 +63,14 @@ TOOLS = OrderedDict([
                                    flow.reverse_regions,GRID|{"reverse_speed_floor_mm_per_s":1.0,"minimum_reverse_stations":2},"selection","mm/s")),
     ("local-rotation", Operation("Measure local planar curl", "Physical channel interpretation",2,2,"none",
                                   flow.local_rotation,GRID,None,"per second")),
+    ("material-line", Operation("Material-line dye test sheet · 染线试验单 (station 108,77)", "Physical channel interpretation",2,2,"none",
+                               material_line.material_line_sheet,
+                               {"station_x_px":108,"station_y_px":77,
+                                "ruler_width_mm":23.75,"ruler_height_mm":14.75,
+                                "endpoint_uncertainty_px":0.5,"body_half_width_px":0.9,
+                                "min_body_span_px":45,"angle_min_deg":-75,"angle_max_deg":75,
+                                "sweep_step_deg":1.0,"trial_direction_degrees":45.0},
+                               "body_b","degrees / px / mm")),
     ("field-repeat", Operation("Recheck an independent photographed flow field", "Independent return",4,4,"none",
                                 flow.compare_fields,GRID|{"repeat_tolerance_mm_per_s":2.0,"required_common_grid_fraction":.65},"selection","mm/s")),
     ("measured-streamline", Operation("Follow a supported spatial streamline", "Measured transport",2,2,"point",

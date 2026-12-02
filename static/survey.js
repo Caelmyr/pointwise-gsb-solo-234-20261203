@@ -22,6 +22,11 @@ const labels = {
   footprint_px:"Search footprint (px)", minimum_pixels:"Minimum pixels", reference_area_mm2:"Known area (mm²)",
   magenta_floor:"Copper tone colour cue", cyan_floor:"Cyan contrast", threshold_margin:"Cue ambiguity",
   minimum_clearance_mm:"Minimum image margin (mm)", maximum_blue_trace_cue:"Maximum blue trace cue",
+  station_x_px:"Station column (native px)", station_y_px:"Station row (native px)",
+  endpoint_uncertainty_px:"Endpoint centroid uncertainty (px)", body_half_width_px:"Body band half width (px)",
+  min_body_span_px:"Minimum body span (px)", angle_min_deg:"Launch angle minimum (deg)",
+  angle_max_deg:"Launch angle maximum (deg)", sweep_step_deg:"Angle sweep step (deg)",
+  trial_direction_degrees:"Adopted trial direction (deg)",
 };
 const palettes = {
   relief:"linear-gradient(90deg,#1a2632,#315856,#769071,#d2bd83,#fcf0ca)",
@@ -308,7 +313,8 @@ function updateFields() {
     "channel-profile":"Select the native column of the real channel transect and the measured row span.",
     "section-flux":"Integrate signed flow only across measurable strips. The summary leaves net flux unknown when any strip is missing.",
     "reverse-regions":"See connected native stations with actual negative horizontal velocity.",
-    "local-rotation":"Read planar curl only at centres with four valid independent nearest neighbours.",
+    "local-rotation":"Read planar curl only at centres with four valid independent nearest neighbours. The two drives share nearly the same curl; for line-length preservation versus stretch at station (108,77), open Material-line dye test sheet with the same A/B pair.",
+    "material-line":"Dye-line sheet at the same station: read the magenta body band and the two coloured end marks on this pair's own A/B originals, compare both calibrated drives over the full launch-angle range, and save the signed direction, lengths and verdict.",
     "field-repeat":"Choose the second exposure of the initial visit, then both original exposures of a truly independent timing tag.",
     "measured-streamline":"Mark a native starting point. Paths stop at a true gap or when four supporting measured neighbours are unavailable.",
     "loop-circulation":"Outline a directed closed route on the first detector original.",
@@ -329,9 +335,10 @@ function updateFields() {
     choice.id = "secondary";
     choice.append(option("","Choose a capture"), ...others.map(x => option(x.id,x.measurement.name)));
     const special = ["pair-support","native-vector","velocity-field","channel-profile","section-flux","reverse-regions","local-rotation",
-      "measured-streamline","loop-circulation","section-balance"].includes(operation());
-    if(special && state.current?.measurement.synthetic){
-      const opposite=state.current.measurement.name.replace(/ · A$/, " · B");
+      "material-line","measured-streamline","loop-circulation","section-balance"].includes(operation());
+    if(special && state.current){
+      // Demo names end with " · A"; normalised ZIP intake names end with " 11 A".
+      const opposite = state.current.measurement.name.replace(/A\s*$/, "B");
       choice.value=others.find(item=>item.measurement.name===opposite)?.id || "";
     }
     const label = make("label","Second capture");
@@ -635,6 +642,10 @@ function updateEvidenceLinks() {
   const report=state.active.report;
   velocityLink.hidden=!(report.vectors?.length || report.section_profile?.length || report.section_contributions?.length);
   if(!velocityLink.hidden) velocityLink.href=resURL(id,"velocity-plate.png");
+  const materialLink=element("download-material-plate");
+  const isMaterialSheet=report.sheet_kind==="material-line-sheet-v1";
+  materialLink.hidden=!isMaterialSheet;
+  if(isMaterialSheet) materialLink.href=resURL(id,"material-plate.png");
   element("download-grid").href = resURL(id,"grid.csv");
   element("download-table").href = resURL(id,"table.csv") + "?" + settings({name:element("table-choice").value});
 }
