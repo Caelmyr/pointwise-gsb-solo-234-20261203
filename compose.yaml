@@ -1,0 +1,16 @@
+name: pulseflow-237
+services:
+  workbench:
+    build: .
+    image: pulseflow:237
+    network_mode: bridge
+    init: true
+    ports:
+      - "127.0.0.1:${PULSEFLOW_HOST_PORT:-20637}:8080"
+    environment:
+      PULSEFLOW_DATA: /data
+      OPENBLAS_NUM_THREADS: '1'
+    volumes:
+      - flow-scenes:/data
+volumes:
+  flow-scenes:
