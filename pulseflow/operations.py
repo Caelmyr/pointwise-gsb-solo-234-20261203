@@ -5,8 +5,8 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from . import circuit, colour, colour_change, cover, contours, field, flow, lineaments, native_check, optical_quality, quality, reflectance, registration, render, scale, texture, timing, transects
-from .store import hash_data, json_text
+from . import circuit, colour, colour_change, cover, contours, field, flow, lineaments, native_check, optical_quality, quality, reflectance, registration, render, scale, slip, texture, timing, transects
+from .store import MissingRecord, hash_data, json_text
 from .values import InputError, mapping, record_id, sequence
 
 
@@ -42,6 +42,13 @@ WINDOW = RULER | {"window_radius_px":9,"maximum_shift_px":6,"minimum_support":.8
                   "minimum_correlation":.58,"minimum_peak_gap":.10,"minimum_pattern_contrast":4.0}
 GRID = WINDOW | {"left_px":27,"right_px":186,"top_px":31,"bottom_px":124,"grid_stride_px":14}
 SECTION = WINDOW | {"section_x_px":101,"top_px":36,"bottom_px":120,"grid_stride_px":14}
+SLIP = RULER | {"mark_r":211,"mark_g":38,"mark_b":231,"station_column_px":102,
+                "guide_span_left_px":80,"guide_span_right_px":123,"minimum_guide_columns":8,
+                "window_radius_px":5,"maximum_shift_px":6,"minimum_common_fraction":.83,
+                "minimum_correlation":.58,"minimum_peak_lead":.10,"minimum_luminance_texture_dn":4.0,
+                "standoff_first_px":5.5,"standoff_last_px":17.5,"standoff_step_px":1.0,
+                "shift_component_uncertainty_px":.5,"allowed_normal_slip_mm_per_s":2.5,
+                "maximum_side_window_distance_mm":2.875,"maximum_tangent_gradient_mm_per_s_per_mm":6.0}
 
 
 TOOLS = OrderedDict([
@@ -53,6 +60,8 @@ TOOLS = OrderedDict([
                                 field.pair_support,RULER,"uncertain","original pixels")),
     ("native-vector", Operation("Read the local tracer displacement", "Station and field",2,2,"point",
                                  field.native_vector, WINDOW | {"x":69,"y":43}, "selection", "mm/s")),
+    ("interface-slip", Operation("Certify slip along the fluorescent interface", "Station and field",2,2,"none",
+                                 slip.interface_slip, SLIP, "selection", "mm/s")),
     ("velocity-field", Operation("Measure the fixed-station velocity field", "Station and field",2,2,"none",
                                   field.velocity_field,GRID|{"minimum_grid_fraction":.70},None,"mm/s")),
     ("channel-profile", Operation("Observed velocity profile across the channel", "Physical channel interpretation",2,2,"none",
@@ -65,6 +74,8 @@ TOOLS = OrderedDict([
                                   flow.local_rotation,GRID,None,"per second")),
     ("field-repeat", Operation("Recheck an independent photographed flow field", "Independent return",4,4,"none",
                                 flow.compare_fields,GRID|{"repeat_tolerance_mm_per_s":2.0,"required_common_grid_fraction":.65},"selection","mm/s")),
+    ("interface-slip-recheck", Operation("Recheck a saved interface slip ticket", "Independent return",2,2,"none",
+                                         slip.interface_slip_recheck, SLIP|{"renew_result_id":""}, "selection", "mm/s")),
     ("measured-streamline", Operation("Follow a supported spatial streamline", "Measured transport",2,2,"point",
                                        circuit.streamline,GRID|{"x":68,"y":45,"path_step_px":3}, "selection","mm/s")),
     ("loop-circulation", Operation("Read circulation along an outlined route", "Measured transport",2,2,"polygon",
@@ -141,6 +152,20 @@ def known_operation(name):
     return TOOLS[name]
 
 
+def prior_slip_ticket(store, workspace_id, ticket_id):
+    if not ticket_id:
+        raise InputError("Choose the saved interface slip ticket to renew.")
+    try:
+        ticket = store.find_result(record_id(ticket_id, "slip ticket"))
+    except MissingRecord:
+        raise InputError("The saved interface slip ticket is not available.") from None
+    if ticket.workspace_id != workspace_id or ticket.operation != "interface-slip":
+        raise InputError("The renewed record is not a saved interface slip ticket from this survey.")
+    if not isinstance(ticket.report.get("promises"), dict):
+        raise InputError("The saved ticket did not certify a slip and cannot be renewed.")
+    return {"id": ticket.id, "report": ticket.report}
+
+
 def compute(store, workspace_id, operation, capture_ids, parameters):
     tool = known_operation(operation)
     frame_ids = tool.capture_ids(capture_ids)
@@ -148,10 +173,15 @@ def compute(store, workspace_id, operation, capture_ids, parameters):
     frames = [store.load_frame(handle) for handle in handles]
     options = dict(tool.defaults)
     options.update(mapping(parameters, "Measurement parameters"))
+    run_options = options
+    if operation == "interface-slip-recheck":
+        run_options = dict(options)
+        run_options["prior_ticket"] = prior_slip_ticket(store, workspace_id, options.get("renew_result_id"))
+        run_options["capture_ids"] = frame_ids
     if tool.maximum > 2:
-        report, arrays = tool.handler(frames, options)
+        report, arrays = tool.handler(frames, run_options)
     else:
-        report, arrays = tool.handler(*frames, options)
+        report, arrays = tool.handler(*frames, run_options)
     if np.asarray(arrays["main"]).shape != frames[0].shape:
         raise RuntimeError("An operation returned a plane outside its reference coordinate grid.")
     report.setdefault("title", tool.title)

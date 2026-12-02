@@ -66,8 +66,16 @@ def _replace_source(report, by_origin, reviewed):
 def _result_rows(store, workspace_id, imported, by_origin):
     rows = []
     origins = []
+    saved_ids = {source_result: uuid4().hex for source_result in imported.results}
     for source_result, record in imported.results.items():
         meta = _replace_source(record["report"], by_origin, record)
+        params = record["params"]
+        renewed = params.get("renew_result_id") if isinstance(params, dict) else None
+        if record["operation"] == "interface-slip-recheck" and renewed in saved_ids:
+            params = dict(params, renew_result_id=saved_ids[renewed])
+            statistics = meta.get("statistics")
+            if isinstance(statistics, dict) and statistics.get("renewed_ticket_id") == renewed:
+                meta = dict(meta, statistics=dict(statistics, renewed_ticket_id=saved_ids[renewed]))
         references = []
         result_capture_ids = []
         for source in record["source"]:
@@ -75,12 +83,12 @@ def _result_rows(store, workspace_id, imported, by_origin):
             result_capture_ids.append(data[0])
             references.append({"id": data[0], "frame_hash": row["frame_hash"], "measurement_hash": source["measurement_hash"]})
         stamp = now_iso()
-        saved = uuid4().hex
+        saved = saved_ids[source_result]
         raw_file = imported.members[f"result/{source_result}.npz"]
         archive_hash = store.blobs.put(raw_file, RESULT_BLOB_LIMIT)
-        fingerprint = reference_hash(record["operation"], references, record["params"], meta, archive_hash)
+        fingerprint = reference_hash(record["operation"], references, params, meta, archive_hash)
         row = (
-            saved, workspace_id, record["operation"], json_text(result_capture_ids), json_text(record["params"]),
+            saved, workspace_id, record["operation"], json_text(result_capture_ids), json_text(params),
             json_text(meta), archive_hash, stamp, json_text(references), fingerprint,
         )
         rows.append(row)

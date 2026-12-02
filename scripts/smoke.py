@@ -22,6 +22,98 @@ def http_client(base):
     return call
 
 
+def upload_client(base):
+    def call(route, fields):
+        boundary="----pulseflow-smoke"
+        chunks=[]
+        for name,value in fields.items():
+            if isinstance(value,tuple):
+                filename,data=value
+                chunks.append((f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"; '
+                               f'filename="{filename}"\r\nContent-Type: application/zip\r\n\r\n').encode()+data+b"\r\n")
+            else:
+                chunks.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"\r\n\r\n{value}\r\n'.encode())
+        body=b"".join(chunks)+f"--{boundary}--\r\n".encode()
+        entry=request.Request(base+route,data=body,method="POST",
+                              headers={"Content-Type":f"multipart/form-data; boundary={boundary}"})
+        try:
+            with request.urlopen(entry,timeout=70) as response:
+                return response.status,response.read()
+        except error.HTTPError as response:
+            return response.code,response.read()
+    return call
+
+
+SLIP_INPUTS=Path(__file__).resolve().parent.parent/"data"/"slip-interface-inputs"
+
+
+def verify_slip(call,upload):
+    """Sign one interface slip ticket from S22, then recheck it with the independent returns."""
+    def data(method,route,payload=None,expected=200):
+        state,body=call(method,route,payload)
+        result=json.loads(body)
+        assert state==expected,(route,state,result)
+        return result
+
+    workspace=data("POST","/api/workspaces",{"title":"Fluorescent interface slip bench","location":"teaching"},201)["id"]
+    scope="/api/workspaces/"+workspace
+    captures={}
+    for name in ("S22","S23","S24","S25","S26","S27","S28"):
+        blob=(SLIP_INPUTS/f"{name}.zip").read_bytes()
+        preview=json.loads(upload(scope+"/intake/preview",{"bundle":(name+".zip",blob)})[1])
+        state,body=upload(scope+"/intake/commit",{"bundle":(name+".zip",blob),"checksum":preview["checksum"]})
+        committed=json.loads(body)
+        assert state==200,(name,committed)
+        for capture in committed["captures"]:
+            captures[capture["measurement"]["name"]]=capture["id"]
+    def pair(name,suffix):
+        return [captures[f"Shear synthesis {name} {suffix} A"],captures[f"Shear synthesis {name} {suffix} B"]]
+
+    ticket=data("POST",scope+"/measure",{"operation":"interface-slip","captures":pair("22","horizontal shear"),
+                                         "params":{},"save":True},201)
+    report=ticket["report"]
+    stats=report["statistics"]
+    assert stats["outcome"]=="certified" and stats["adopted_standoff_px"]==6.5,stats
+    assert stats["guide_columns_before"]==44 and stats["guide_columns_after"]==44
+    promises=report["promises"]
+    assert abs(promises["minimum_common_support"]-106/121)<1e-4
+    assert abs(promises["maximum_observed_distance_mm"]-1.4375)<1e-9
+    assert stats["upper_normal_margin_mm_per_s"]<=2.5 and stats["lower_normal_margin_mm_per_s"]<=2.5
+    assert stats["upper_edge_tangent_lo_mm_per_s"]>0 and stats["lower_edge_tangent_hi_mm_per_s"]<0
+    assert len(report["standoff_candidates"])==13 and len(report["side_windows"])==2
+    ticket_id=ticket["id"]
+    assert data("POST",f"/api/results/{ticket_id}/reproduce",{})["match"]
+
+    returns={"23":("normal confirmation","reused"),"24":("slanted drain junction","confirmed change"),
+             "25":("guide missing","missing evidence"),"26":("physically translating guide","reused"),
+             "27":("stronger direct evidence near the slow edge","reused"),
+             "28":("occluded near edge with full guide","missing evidence")}
+    outcomes={}
+    for name,(suffix,expected) in returns.items():
+        recheck=data("POST",scope+"/measure",{"operation":"interface-slip-recheck","captures":pair(name,suffix),
+                                              "params":{"renew_result_id":ticket_id},"save":True},201)
+        outcome=recheck["report"]["statistics"]["return_outcome"]
+        assert outcome==expected,(name,outcome,expected)
+        assert data("POST",f"/api/results/{recheck['id']}/reproduce",{})["match"]
+        outcomes[name]=outcome
+    moving=data("POST",scope+"/measure",{"operation":"interface-slip-recheck","captures":pair("26","physically translating guide"),
+                                         "params":{"renew_result_id":ticket_id},"save":False})
+    assert moving["report"]["statistics"]["guide_normal_shift_px"]==1.0
+    occluded=data("POST",scope+"/measure",{"operation":"interface-slip-recheck","captures":pair("28","occluded near edge with full guide"),
+                                           "params":{"renew_result_id":ticket_id},"save":False})
+    evidence=occluded["report"]["new_usable_evidence"]
+    assert evidence and evidence[0]["standoff_px"]==15.5 and occluded["report"]["ticket_promises"]==promises
+    unavailable=data("POST",scope+"/measure",{"operation":"interface-slip","captures":pair("25","guide missing"),
+                                              "params":{},"save":False})
+    assert unavailable["report"]["statistics"]["outcome"]=="unavailable"
+    no_ticket=data("POST",scope+"/measure",{"operation":"interface-slip-recheck","captures":pair("23","normal confirmation"),
+                                            "params":{},"save":False},400)
+    assert "slip ticket" in no_ticket["error"]
+    return {"workspace":workspace,"ticket_id":ticket_id,"ticket_promises":promises,"return_outcomes":outcomes,
+            "moving_guide_shift_px":moving["report"]["statistics"]["guide_normal_shift_px"],
+            "occluded_new_evidence":evidence}
+
+
 def verify(call):
     def data(method,route,payload=None,expected=200):
         state,body=call(method,route,payload)
@@ -133,7 +225,12 @@ def main():
     parser.add_argument("--base",default="http://127.0.0.1:20637")
     parser.add_argument("--output",type=Path)
     opts=parser.parse_args()
-    text=json.dumps(verify(http_client(opts.base)),ensure_ascii=False,indent=2)+"\n"
+    result=verify(http_client(opts.base))
+    if SLIP_INPUTS.is_dir():
+        result["interface_slip"]=verify_slip(http_client(opts.base),upload_client(opts.base))
+    else:
+        result["interface_slip"]="skipped: data/slip-interface-inputs is not present"
+    text=json.dumps(result,ensure_ascii=False,indent=2)+"\n"
     if opts.output:
         opts.output.write_text(text)
     else:

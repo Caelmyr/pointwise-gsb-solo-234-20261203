@@ -22,6 +22,17 @@ const labels = {
   footprint_px:"Search footprint (px)", minimum_pixels:"Minimum pixels", reference_area_mm2:"Known area (mm²)",
   magenta_floor:"Copper tone colour cue", cyan_floor:"Cyan contrast", threshold_margin:"Cue ambiguity",
   minimum_clearance_mm:"Minimum image margin (mm)", maximum_blue_trace_cue:"Maximum blue trace cue",
+  mark_r:"Guide mark red", mark_g:"Guide mark green", mark_b:"Guide mark blue",
+  station_column_px:"Station detector column", guide_span_left_px:"Guide span first column",
+  guide_span_right_px:"Guide span last column", minimum_guide_columns:"Minimum guide columns",
+  minimum_common_fraction:"Minimum common support", minimum_peak_lead:"Minimum peak lead",
+  minimum_luminance_texture_dn:"Minimum luminance texture (DN)",
+  standoff_first_px:"First standoff (px)", standoff_last_px:"Last standoff (px)",
+  standoff_step_px:"Standoff step (px)", shift_component_uncertainty_px:"Shift uncertainty (px)",
+  allowed_normal_slip_mm_per_s:"Allowed normal slip (mm/s)",
+  maximum_side_window_distance_mm:"Maximum window distance (mm)",
+  maximum_tangent_gradient_mm_per_s_per_mm:"Tangent speed change limit (mm/s per mm)",
+  renew_result_id:"Saved slip ticket id",
 };
 const palettes = {
   relief:"linear-gradient(90deg,#1a2632,#315856,#769071,#d2bd83,#fcf0ca)",
@@ -304,6 +315,8 @@ function updateFields() {
     "camera-gauge":"Enter the real horizontal and vertical side lengths. Check all four individual photographed spans.",
     "pair-support":"Choose the native second photograph with the same photographed clock and leave unsupported regions unobserved.",
     "native-vector":"Click a native station or enter its measured column and row. Read actual shifts, pulse timing, and candidate ambiguity.",
+    "interface-slip":"Reads the fluorescent guide on each original, scans the symmetric standoff pairs and certifies opposed edge slip only when each side passes its own normal margin. Save to keep the ticket promises.",
+    "interface-slip-recheck":"Choose the return pair and the saved slip ticket. The return may use a closer suitable window pair within the ticket's saved distance and support promises.",
     "velocity-field":"Choose your fixed station bounds and spacing. Check limits and actual native support before saving.",
     "channel-profile":"Select the native column of the real channel transect and the measured row span.",
     "section-flux":"Integrate signed flow only across measurable strips. The summary leaves net flux unknown when any strip is missing.",
@@ -315,6 +328,24 @@ function updateFields() {
     "section-balance":"Set two physical section columns. Both must be measured over the same channel strips.",
   }[operation()] || instructions[tool.drawing];
   element("parameter-fields").replaceChildren(...Object.entries(tool.defaults).map(([field, value]) => configureField(field,value)));
+  if (operation() === "interface-slip-recheck") {
+    const renew = document.querySelector('[data-parameter="renew_result_id"]');
+    const tickets = state.results.filter(item => item.operation === "interface-slip");
+    const picker = make("select");
+    picker.append(option("", tickets.length ? "Choose a saved slip ticket" : "No saved slip ticket in this batch"));
+    for (const item of tickets) {
+      const outcome = item.report?.statistics?.outcome || "unreviewed";
+      picker.append(option(item.id, longDate(item.created_at) + " · " + outcome + " · " + item.id.slice(0,8)));
+    }
+    picker.addEventListener("change", () => { if (renew) renew.value = picker.value; });
+    const label = make("label", "Saved slip ticket", "field");
+    label.append(picker);
+    renew?.closest(".field")?.before(label);
+    if (tickets.length === 1) {
+      picker.value = tickets[0].id;
+      picker.dispatchEvent(new Event("change"));
+    }
+  }
   element("advanced").value = "";
   const examples = {
     scale:{references:[{points:[[23,35],[236,35]],length_mm:21.3}]},
@@ -329,9 +360,11 @@ function updateFields() {
     choice.id = "secondary";
     choice.append(option("","Choose a capture"), ...others.map(x => option(x.id,x.measurement.name)));
     const special = ["pair-support","native-vector","velocity-field","channel-profile","section-flux","reverse-regions","local-rotation",
-      "measured-streamline","loop-circulation","section-balance"].includes(operation());
-    if(special && state.current?.measurement.synthetic){
-      const opposite=state.current.measurement.name.replace(/ · A$/, " · B");
+      "measured-streamline","loop-circulation","section-balance","interface-slip","interface-slip-recheck"].includes(operation());
+    if(special && (state.current?.measurement.synthetic || operation().startsWith("interface-slip"))){
+      const currentName=state.current?.measurement.name || "";
+      const swapped=currentName.replace(/ · A$/, " · B");
+      const opposite=swapped===currentName ? currentName.replace(/ A$/, " B") : swapped;
       choice.value=others.find(item=>item.measurement.name===opposite)?.id || "";
     }
     const label = make("label","Second capture");
