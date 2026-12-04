@@ -1,0 +1,705 @@
+{
+ "W13": {
+  "window_left": 81,
+  "pair": 13,
+  "interval_ms": 25.0,
+  "target_bands": [
+   {
+    "band": 1,
+    "rows": "36-49",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.463
+   },
+   {
+    "band": 2,
+    "rows": "50-63",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.727
+   },
+   {
+    "band": 3,
+    "rows": "64-77",
+    "q": true,
+    "v": 10.035,
+    "flux": 17.562,
+    "status": "measured"
+   },
+   {
+    "band": 4,
+    "rows": "78-91",
+    "q": true,
+    "v": -9.919,
+    "flux": -17.358,
+    "status": "measured"
+   },
+   {
+    "band": 5,
+    "rows": "92-105",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.727
+   },
+   {
+    "band": 6,
+    "rows": "106-119",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.727
+   }
+  ],
+  "port_balance": 26.9012,
+  "port_missing": [],
+  "left_u": [
+   10.1605,
+   5.0928,
+   10.0097,
+   -9.8651,
+   0.0281,
+   -0.2096
+  ],
+  "top_v": [
+   0.1933,
+   0.2006,
+   0.0609,
+   0.0218,
+   0.105,
+   0.092,
+   0.007
+  ],
+  "bottom_v": [
+   0.2812,
+   -0.0023,
+   -0.0643,
+   0.0441,
+   0.0527,
+   0.005,
+   0.0528
+  ],
+  "hidden_bands": [
+   1,
+   2,
+   5,
+   6
+  ],
+  "fixed_target_net": 0.2033,
+  "net_range": [
+   22.9012,
+   30.9012
+  ],
+  "return_upper": 171.3583,
+  "direction_signable": "positive",
+  "return_signable": false
+ },
+ "E14": {
+  "window_left": 103,
+  "pair": 14,
+  "interval_ms": 25.0,
+  "target_bands": [
+   {
+    "band": 1,
+    "rows": "36-49",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.636
+   },
+   {
+    "band": 2,
+    "rows": "50-63",
+    "q": true,
+    "v": 5.022,
+    "flux": 8.788,
+    "status": "measured"
+   },
+   {
+    "band": 3,
+    "rows": "64-77",
+    "q": true,
+    "v": 10.035,
+    "flux": 17.562,
+    "status": "measured"
+   },
+   {
+    "band": 4,
+    "rows": "78-91",
+    "q": true,
+    "v": -9.919,
+    "flux": -17.358,
+    "status": "measured"
+   },
+   {
+    "band": 5,
+    "rows": "92-105",
+    "q": true,
+    "v": 0.045,
+    "flux": 0.079,
+    "status": "measured"
+   },
+   {
+    "band": 6,
+    "rows": "106-119",
+    "q": true,
+    "v": 0.002,
+    "flux": 0.003,
+    "status": "measured"
+   }
+  ],
+  "port_balance": null,
+  "port_missing": [
+   "left bands 1,2,3,4,5,6",
+   "top bands 1,2,3",
+   "bottom bands 1,2,3"
+  ],
+  "left_u": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "top_v": [
+   null,
+   null,
+   null,
+   0.0218,
+   0.105,
+   0.092,
+   0.007
+  ],
+  "bottom_v": [
+   null,
+   null,
+   null,
+   0.0441,
+   0.0527,
+   0.005,
+   0.0528
+  ],
+  "hidden_bands": [
+   1
+  ],
+  "fixed_target_net": 9.0725,
+  "net_range": [
+   -29.4275,
+   47.5725
+  ],
+  "return_upper": 55.8583,
+  "direction_signable": "none",
+  "return_signable": true
+ },
+ "W16": {
+  "window_left": 81,
+  "pair": 16,
+  "interval_ms": 18.75,
+  "target_bands": [
+   {
+    "band": 1,
+    "rows": "36-49",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.463
+   },
+   {
+    "band": 2,
+    "rows": "50-63",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.727
+   },
+   {
+    "band": 3,
+    "rows": "64-77",
+    "q": true,
+    "v": 9.931,
+    "flux": 17.379,
+    "status": "measured"
+   },
+   {
+    "band": 4,
+    "rows": "78-91",
+    "q": true,
+    "v": -10.105,
+    "flux": -17.683,
+    "status": "measured"
+   },
+   {
+    "band": 5,
+    "rows": "92-105",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.727
+   },
+   {
+    "band": 6,
+    "rows": "106-119",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.727
+   }
+  ],
+  "port_balance": 26.872,
+  "port_missing": [],
+  "left_u": [
+   9.654,
+   5.4342,
+   10.5004,
+   -9.9849,
+   0.0277,
+   0.2671
+  ],
+  "top_v": [
+   0.1069,
+   -0.1683,
+   -0.2323,
+   0.261,
+   -0.6018,
+   0.1013,
+   0.1095
+  ],
+  "bottom_v": [
+   -0.0234,
+   -0.0538,
+   0.1169,
+   0.5372,
+   -0.0226,
+   0.0575,
+   0.0507
+  ],
+  "hidden_bands": [
+   1,
+   2,
+   5,
+   6
+  ],
+  "fixed_target_net": -0.304,
+  "net_range": [
+   22.872,
+   30.872
+  ],
+  "return_upper": 171.6832,
+  "direction_signable": "positive",
+  "return_signable": false
+ },
+ "E17": {
+  "window_left": 103,
+  "pair": 17,
+  "interval_ms": 18.75,
+  "target_bands": [
+   {
+    "band": 1,
+    "rows": "36-49",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.636
+   },
+   {
+    "band": 2,
+    "rows": "50-63",
+    "q": true,
+    "v": 5.363,
+    "flux": 9.385,
+    "status": "measured"
+   },
+   {
+    "band": 3,
+    "rows": "64-77",
+    "q": true,
+    "v": 9.931,
+    "flux": 17.379,
+    "status": "measured"
+   },
+   {
+    "band": 4,
+    "rows": "78-91",
+    "q": true,
+    "v": -10.105,
+    "flux": -17.683,
+    "status": "measured"
+   },
+   {
+    "band": 5,
+    "rows": "92-105",
+    "q": true,
+    "v": 0.021,
+    "flux": 0.036,
+    "status": "measured"
+   },
+   {
+    "band": 6,
+    "rows": "106-119",
+    "q": true,
+    "v": -0.008,
+    "flux": -0.015,
+    "status": "measured"
+   }
+  ],
+  "port_balance": null,
+  "port_missing": [
+   "left bands 1,2,3,4,5,6",
+   "top bands 1,2,3",
+   "bottom bands 1,2,3"
+  ],
+  "left_u": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "top_v": [
+   null,
+   null,
+   null,
+   0.261,
+   -0.6018,
+   0.1013,
+   0.1095
+  ],
+  "bottom_v": [
+   null,
+   null,
+   null,
+   0.5372,
+   -0.0226,
+   0.0575,
+   0.0507
+  ],
+  "hidden_bands": [
+   1
+  ],
+  "fixed_target_net": 9.1028,
+  "net_range": [
+   -29.3972,
+   47.6028
+  ],
+  "return_upper": 56.1978,
+  "direction_signable": "none",
+  "return_signable": true
+ },
+ "W18": {
+  "window_left": 81,
+  "pair": 18,
+  "interval_ms": 25.0,
+  "target_bands": [
+   {
+    "band": 1,
+    "rows": "36-49",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.463
+   },
+   {
+    "band": 2,
+    "rows": "50-63",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.727
+   },
+   {
+    "band": 3,
+    "rows": "64-77",
+    "q": true,
+    "v": 10.032,
+    "flux": 17.555,
+    "status": "measured"
+   },
+   {
+    "band": 4,
+    "rows": "78-91",
+    "q": true,
+    "v": -9.954,
+    "flux": -17.42,
+    "status": "measured"
+   },
+   {
+    "band": 5,
+    "rows": "92-105",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.727
+   },
+   {
+    "band": 6,
+    "rows": "106-119",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.727
+   }
+  ],
+  "port_balance": -41.76,
+  "port_missing": [],
+  "left_u": [
+   10.0043,
+   4.8713,
+   9.9933,
+   -10.0151,
+   -0.0552,
+   -0.0794
+  ],
+  "top_v": [
+   -0.4465,
+   -1.3943,
+   -22.8175,
+   -23.9427,
+   -17.5996,
+   -8.0492,
+   -2.669
+  ],
+  "bottom_v": [
+   0.1253,
+   0.0104,
+   -0.0479,
+   0.0038,
+   -0.0045,
+   0.0415,
+   0.1167
+  ],
+  "hidden_bands": [
+   1,
+   2,
+   5,
+   6
+  ],
+  "fixed_target_net": 0.1353,
+  "net_range": [
+   -45.76,
+   -37.76
+  ],
+  "return_upper": 171.4199,
+  "direction_signable": "negative",
+  "return_signable": false
+ },
+ "E19": {
+  "window_left": 103,
+  "pair": 19,
+  "interval_ms": 25.0,
+  "target_bands": [
+   {
+    "band": 1,
+    "rows": "36-49",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.636
+   },
+   {
+    "band": 2,
+    "rows": "50-63",
+    "q": true,
+    "v": 21.811,
+    "flux": 38.169,
+    "status": "measured"
+   },
+   {
+    "band": 3,
+    "rows": "64-77",
+    "q": true,
+    "v": 10.035,
+    "flux": 17.562,
+    "status": "measured"
+   },
+   {
+    "band": 4,
+    "rows": "78-91",
+    "q": true,
+    "v": -9.919,
+    "flux": -17.358,
+    "status": "measured"
+   },
+   {
+    "band": 5,
+    "rows": "92-105",
+    "q": true,
+    "v": -10.658,
+    "flux": -18.651,
+    "status": "measured"
+   },
+   {
+    "band": 6,
+    "rows": "106-119",
+    "q": true,
+    "v": 20.688,
+    "flux": 36.203,
+    "status": "measured"
+   }
+  ],
+  "port_balance": null,
+  "port_missing": [
+   "left bands 1,2,3,4,5,6",
+   "top bands 1,2,3",
+   "bottom bands 1,2,3"
+  ],
+  "left_u": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "top_v": [
+   null,
+   null,
+   null,
+   1.8847,
+   0.8868,
+   0.5355,
+   0.0842
+  ],
+  "bottom_v": [
+   null,
+   null,
+   null,
+   1.297,
+   0.6053,
+   0.0674,
+   0.0327
+  ],
+  "hidden_bands": [
+   1
+  ],
+  "fixed_target_net": 55.9244,
+  "net_range": [
+   17.4244,
+   94.4244
+  ],
+  "return_upper": 74.5097,
+  "direction_signable": "positive",
+  "return_signable": false
+ },
+ "W21": {
+  "window_left": 81,
+  "pair": 21,
+  "interval_ms": 25.0,
+  "target_bands": [
+   {
+    "band": 1,
+    "rows": "36-49",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.463
+   },
+   {
+    "band": 2,
+    "rows": "50-63",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.727
+   },
+   {
+    "band": 3,
+    "rows": "64-77",
+    "q": true,
+    "v": 10.032,
+    "flux": 17.555,
+    "status": "measured"
+   },
+   {
+    "band": 4,
+    "rows": "78-91",
+    "q": true,
+    "v": -9.954,
+    "flux": -17.42,
+    "status": "measured"
+   },
+   {
+    "band": 5,
+    "rows": "92-105",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.727
+   },
+   {
+    "band": 6,
+    "rows": "106-119",
+    "q": false,
+    "v": null,
+    "flux": null,
+    "status": "missing original support",
+    "support": 0.727
+   }
+  ],
+  "port_balance": null,
+  "port_missing": [
+   "top bands 3,4,5"
+  ],
+  "left_u": [
+   10.0043,
+   4.8713,
+   9.9933,
+   -10.0151,
+   -0.0552,
+   -0.0794
+  ],
+  "top_v": [
+   -0.4465,
+   -1.3943,
+   null,
+   null,
+   null,
+   -8.0492,
+   -2.669
+  ],
+  "bottom_v": [
+   0.1253,
+   0.0104,
+   -0.0479,
+   0.0038,
+   -0.0045,
+   0.0415,
+   0.1167
+  ],
+  "hidden_bands": [
+   1,
+   2,
+   5,
+   6
+  ],
+  "fixed_target_net": 0.1353,
+  "net_range": [
+   -153.8647,
+   154.1353
+  ],
+  "return_upper": 171.4199,
+  "direction_signable": "none",
+  "return_signable": false
+ }
+}

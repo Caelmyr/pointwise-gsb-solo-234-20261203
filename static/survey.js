@@ -306,7 +306,7 @@ function updateFields() {
     "native-vector":"Click a native station or enter its measured column and row. Read actual shifts, pulse timing, and candidate ambiguity.",
     "velocity-field":"Choose your fixed station bounds and spacing. Check limits and actual native support before saving.",
     "channel-profile":"Select the native column of the real channel transect and the measured row span.",
-    "section-flux":"Integrate signed flow only across measurable strips. The summary leaves net flux unknown when any strip is missing.",
+    "section-flux":"Integrate signed flow only across measurable strips. Add aperture_left_px (and the fixed 57-px width) to issue a forensic aperture ticket from that window's first-exposure cover: it signs section direction and/or the return-flow limit, lists ranged unsupported strips, port balance, side flow, conflicts and the next-shift deficit.",
     "reverse-regions":"See connected native stations with actual negative horizontal velocity.",
     "local-rotation":"Read planar curl only at centres with four valid independent nearest neighbours.",
     "field-repeat":"Choose the second exposure of the initial visit, then both original exposures of a truly independent timing tag.",
@@ -440,9 +440,37 @@ function profileChart(item) {
   draw.stroke();
   return canvas;
 }
+function apertureTicketBlock(ticket) {
+  const f = ticket.findings;
+  const block = make("div", undefined, "aperture-ticket");
+  const layout = ticket.layout;
+  block.append(make("h4", `Forensic aperture ticket · native cols ${layout.aperture_left_px}–${layout.aperture_right_exclusive_px - 1} (${layout.aperture_width_px} wide)`));
+  const line = (label, value) => {
+    const row = make("div", undefined, "ticket-line");
+    row.append(make("strong", label), make("span", valueLabel(value)));
+    return row;
+  };
+  block.append(line("Photographed pair", `${ticket.original_evidence.photographed_pair} · ${(ticket.original_evidence.measured_interval_s * 1000).toFixed(3)} ms`));
+  block.append(line("Net target interval (mm²/s)", f.net_target_interval_mm2_per_s));
+  block.append(line("Return flow interval (mm²/s)", f.return_flow_interval_mm2_per_s));
+  block.append(line("Signed direction", f.direction));
+  block.append(line("Signed purposes", f.signed_purposes.length ? f.signed_purposes.join(", ") : "none"));
+  block.append(line("Unsupported target strips", ticket.target_section.unsupported_strip_count));
+  if (ticket.ports.balance.all_ports_complete) {
+    block.append(line("Box balance (mm²/s)", ticket.ports.balance.box_balance_mm2_per_s));
+  } else {
+    const missing = ticket.ports.balance.missing_port_bands.map(m => `${m.port}#${m.band}`).join(", ");
+    block.append(line("Balance unavailable, missing", missing));
+  }
+  if (f.actual_side_flow_bands.length) block.append(line("Actual side flow", f.actual_side_flow_bands.map(s => `${s.port}#${s.band}`).join(", ")));
+  for (const deficit of f.deficits_for_next_shift) block.append(make("p", deficit, "ticket-deficit"));
+  if (f.conflicting_evidence.length) block.append(make("p", "Conflicting evidence: " + JSON.stringify(f.conflicting_evidence), "ticket-conflict"));
+  return block;
+}
 function reportData(target, report, showDecision = true) {
   const result = [];
   if (report.legend) result.push(make("p",report.legend));
+  if (report.aperture_ticket) result.push(apertureTicketBlock(report.aperture_ticket));
   if (showDecision && report.decision?.reason) result.push(make("p",report.decision.reason));
   if (report.profile) {
     const profile = profileChart(report.profile);

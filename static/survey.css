@@ -98,6 +98,13 @@ details summary{cursor:pointer;margin-bottom:7px}
 .metric strong{display:block;font-size:15px;color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .metric small{display:block;font-size:10px;margin-top:3px;color:var(--soft)}
 .data-block{margin:9px 0}
+.aperture-ticket{margin:10px 0;padding:10px 12px;background:#f3f8f6;border:1px solid var(--line);border-radius:6px}
+.aperture-ticket h4{margin:0 0 8px;color:var(--ink)}
+.ticket-line{display:flex;gap:8px;font-size:12px;padding:2px 0;flex-wrap:wrap}
+.ticket-line strong{color:var(--soft);min-width:210px}
+.ticket-line span{color:var(--ink);font-variant-numeric:tabular-nums}
+.ticket-deficit{margin:5px 0 0;font-size:11px;color:#9a4a1f}
+.ticket-conflict{margin:5px 0 0;font-size:11px;color:#8a1f2d;font-weight:650}
 .data-block table{border-collapse:collapse;min-width:100%;font-size:11px}
 .table-scroll{overflow:auto;max-height:270px}
 .data-block :is(th,td){padding:5px;text-align:left;border-top:1px solid var(--line);white-space:nowrap}

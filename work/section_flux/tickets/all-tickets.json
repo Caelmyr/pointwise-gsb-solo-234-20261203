@@ -1,0 +1,3694 @@
+{
+ "W13": {
+  "layout": {
+   "aperture_left_px": 81,
+   "aperture_right_exclusive_px": 138,
+   "aperture_width_px": 57,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120
+  },
+  "original_evidence": {
+   "first_original_name": "W13-A.png",
+   "first_support_name": "W13-A-support.png",
+   "first_original_sha256": "2e1c33079cc8e0f943645b1e13e6859f892febc321f9817eeaa86b1ec26f9e62",
+   "first_support_sha256": "053e730f76363be544057670f5ea5182973bf1ac92475856e0c681bd80874b20",
+   "second_original_name": "W13-B.png",
+   "second_original_sha256": "dba875004ede68f0beb2a32787c16a925ae8e1e298caa93296b5b3e4b4b6bcfb",
+   "photographed_pair": 13,
+   "measured_interval_s": 0.025,
+   "mm_per_native_pixel": 0.125
+  },
+  "window_settings": {
+   "window_radius_px": 5,
+   "maximum_shift_px": 6,
+   "minimum_support": 0.83
+  },
+  "target_section": {
+   "native_column": 135,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120,
+   "band_height_px": 14,
+   "strip_width_mm": 1.75,
+   "hidden_speed_limits_mm_per_s": [
+    -22.0,
+    22.0
+   ],
+   "strips": [
+    {
+     "role": "target",
+     "band": 1,
+     "native_x": 135,
+     "native_y": 42,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.4628099173553719,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 2,
+     "native_x": 135,
+     "native_y": 56,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7272727272727273,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 3,
+     "native_x": 135,
+     "native_y": 70,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 10.03518,
+     "signed_flux_mm2_per_s": 17.56156,
+     "velocity_interval_mm_per_s": [
+      10.03518,
+      10.03518
+     ]
+    },
+    {
+     "role": "target",
+     "band": 4,
+     "native_x": 135,
+     "native_y": 84,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -9.91903,
+     "signed_flux_mm2_per_s": -17.35831,
+     "velocity_interval_mm_per_s": [
+      -9.91903,
+      -9.91903
+     ]
+    },
+    {
+     "role": "target",
+     "band": 5,
+     "native_x": 135,
+     "native_y": 98,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7272727272727273,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 6,
+     "native_x": 135,
+     "native_y": 112,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7272727272727273,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    }
+   ],
+   "observed_strip_count": 2,
+   "unsupported_strip_count": 4,
+   "strip_sum_interval_mm2_per_s": [
+    -153.79675,
+    154.20325
+   ]
+  },
+  "ports": {
+   "left_native_column": 86,
+   "top_native_row": 36,
+   "bottom_native_row": 120,
+   "port_band_width_px": 7,
+   "port_strip_width_mm": 0.875,
+   "left_strips": [
+    {
+     "role": "left",
+     "band": 1,
+     "native_x": 86,
+     "native_y": 42,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 10.16048,
+     "signed_flux_mm2_per_s": 17.78083,
+     "velocity_interval_mm_per_s": [
+      10.16048,
+      10.16048
+     ]
+    },
+    {
+     "role": "left",
+     "band": 2,
+     "native_x": 86,
+     "native_y": 56,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 5.09278,
+     "signed_flux_mm2_per_s": 8.91237,
+     "velocity_interval_mm_per_s": [
+      5.09278,
+      5.09278
+     ]
+    },
+    {
+     "role": "left",
+     "band": 3,
+     "native_x": 86,
+     "native_y": 70,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 10.00968,
+     "signed_flux_mm2_per_s": 17.51694,
+     "velocity_interval_mm_per_s": [
+      10.00968,
+      10.00968
+     ]
+    },
+    {
+     "role": "left",
+     "band": 4,
+     "native_x": 86,
+     "native_y": 84,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -9.86507,
+     "signed_flux_mm2_per_s": -17.26387,
+     "velocity_interval_mm_per_s": [
+      -9.86507,
+      -9.86507
+     ]
+    },
+    {
+     "role": "left",
+     "band": 5,
+     "native_x": 86,
+     "native_y": 98,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 0.02814,
+     "signed_flux_mm2_per_s": 0.04924,
+     "velocity_interval_mm_per_s": [
+      0.02814,
+      0.02814
+     ]
+    },
+    {
+     "role": "left",
+     "band": 6,
+     "native_x": 86,
+     "native_y": 112,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -0.20955,
+     "signed_flux_mm2_per_s": -0.36672,
+     "velocity_interval_mm_per_s": [
+      -0.20955,
+      -0.20955
+     ]
+    }
+   ],
+   "top_strips": [
+    {
+     "role": "top",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.19334,
+     "signed_flux_mm2_per_s": 0.16917,
+     "velocity_interval_mm_per_s": [
+      0.19334,
+      0.19334
+     ]
+    },
+    {
+     "role": "top",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.20062,
+     "signed_flux_mm2_per_s": 0.17554,
+     "velocity_interval_mm_per_s": [
+      0.20062,
+      0.20062
+     ]
+    },
+    {
+     "role": "top",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.06085,
+     "signed_flux_mm2_per_s": 0.05324,
+     "velocity_interval_mm_per_s": [
+      0.06085,
+      0.06085
+     ]
+    },
+    {
+     "role": "top",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.02183,
+     "signed_flux_mm2_per_s": 0.0191,
+     "velocity_interval_mm_per_s": [
+      0.02183,
+      0.02183
+     ]
+    },
+    {
+     "role": "top",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.10497,
+     "signed_flux_mm2_per_s": 0.09185,
+     "velocity_interval_mm_per_s": [
+      0.10497,
+      0.10497
+     ]
+    },
+    {
+     "role": "top",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.09196,
+     "signed_flux_mm2_per_s": 0.08047,
+     "velocity_interval_mm_per_s": [
+      0.09196,
+      0.09196
+     ]
+    },
+    {
+     "role": "top",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.00702,
+     "signed_flux_mm2_per_s": 0.00614,
+     "velocity_interval_mm_per_s": [
+      0.00702,
+      0.00702
+     ]
+    }
+   ],
+   "bottom_strips": [
+    {
+     "role": "bottom",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.28117,
+     "signed_flux_mm2_per_s": 0.24603,
+     "velocity_interval_mm_per_s": [
+      0.28117,
+      0.28117
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.00227,
+     "signed_flux_mm2_per_s": -0.00199,
+     "velocity_interval_mm_per_s": [
+      -0.00227,
+      -0.00227
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.06426,
+     "signed_flux_mm2_per_s": -0.05623,
+     "velocity_interval_mm_per_s": [
+      -0.06426,
+      -0.06426
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.0441,
+     "signed_flux_mm2_per_s": 0.03859,
+     "velocity_interval_mm_per_s": [
+      0.0441,
+      0.0441
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.05268,
+     "signed_flux_mm2_per_s": 0.0461,
+     "velocity_interval_mm_per_s": [
+      0.05268,
+      0.05268
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.00496,
+     "signed_flux_mm2_per_s": 0.00434,
+     "velocity_interval_mm_per_s": [
+      0.00496,
+      0.00496
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.05275,
+     "signed_flux_mm2_per_s": 0.04616,
+     "velocity_interval_mm_per_s": [
+      0.05275,
+      0.05275
+     ]
+    }
+   ],
+   "balance": {
+    "left_rightward_flux_mm2_per_s": 26.62879,
+    "top_downward_flux_mm2_per_s": 0.59551,
+    "bottom_downward_flux_mm2_per_s": 0.323,
+    "box_balance_mm2_per_s": 26.9013,
+    "certified_residual_mm2_per_s": 4.0,
+    "net_target_interval_mm2_per_s": [
+     22.9013,
+     30.9013
+    ],
+    "all_ports_complete": true
+   }
+  },
+  "findings": {
+   "net_target_interval_mm2_per_s": [
+    22.9013,
+    30.9013
+   ],
+   "return_flow_interval_mm2_per_s": [
+    17.35831,
+    171.35831
+   ],
+   "return_flow_limit_mm2_per_s": 62.0,
+   "direction": "positive",
+   "signed_purposes": [
+    "section_direction"
+   ],
+   "actual_side_flow_bands": [],
+   "conflicting_evidence": [],
+   "deficits_for_next_shift": [
+    "return_flow_limit: return upper bound 171.358 mm^2/s exceeds 62.0; 4 target strip(s) need an observed negative-velocity bound."
+   ],
+   "reopen_receipt": {
+    "reopened_against": [],
+    "verdict": "no prior commitment supplied"
+   }
+  }
+ },
+ "E14": {
+  "layout": {
+   "aperture_left_px": 103,
+   "aperture_right_exclusive_px": 160,
+   "aperture_width_px": 57,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120
+  },
+  "original_evidence": {
+   "first_original_name": "E14-A.png",
+   "first_support_name": "E14-A-support.png",
+   "first_original_sha256": "77a9fb364e4c0d2d00e73a09bf7714ae03a094bb497d680017015062cdba0c83",
+   "first_support_sha256": "e3e0d41410062302b58c4e73bff2cef97e58fcd4bce8cba7ff085a2d36288cc4",
+   "second_original_name": "E14-B.png",
+   "second_original_sha256": "4d82b01f0cba3ede98b279ee663d1b93fd1876919b4e9f64ac326fcaccb27ed8",
+   "photographed_pair": 14,
+   "measured_interval_s": 0.025,
+   "mm_per_native_pixel": 0.125
+  },
+  "window_settings": {
+   "window_radius_px": 5,
+   "maximum_shift_px": 6,
+   "minimum_support": 0.83
+  },
+  "target_section": {
+   "native_column": 135,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120,
+   "band_height_px": 14,
+   "strip_width_mm": 1.75,
+   "hidden_speed_limits_mm_per_s": [
+    -22.0,
+    22.0
+   ],
+   "strips": [
+    {
+     "role": "target",
+     "band": 1,
+     "native_x": 135,
+     "native_y": 42,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.6363636363636364,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 2,
+     "native_x": 135,
+     "native_y": 56,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 5.02152,
+     "signed_flux_mm2_per_s": 8.78766,
+     "velocity_interval_mm_per_s": [
+      5.02152,
+      5.02152
+     ]
+    },
+    {
+     "role": "target",
+     "band": 3,
+     "native_x": 135,
+     "native_y": 70,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 10.03518,
+     "signed_flux_mm2_per_s": 17.56156,
+     "velocity_interval_mm_per_s": [
+      10.03518,
+      10.03518
+     ]
+    },
+    {
+     "role": "target",
+     "band": 4,
+     "native_x": 135,
+     "native_y": 84,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -9.91903,
+     "signed_flux_mm2_per_s": -17.35831,
+     "velocity_interval_mm_per_s": [
+      -9.91903,
+      -9.91903
+     ]
+    },
+    {
+     "role": "target",
+     "band": 5,
+     "native_x": 135,
+     "native_y": 98,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 0.04499,
+     "signed_flux_mm2_per_s": 0.07874,
+     "velocity_interval_mm_per_s": [
+      0.04499,
+      0.04499
+     ]
+    },
+    {
+     "role": "target",
+     "band": 6,
+     "native_x": 135,
+     "native_y": 112,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 0.00161,
+     "signed_flux_mm2_per_s": 0.00281,
+     "velocity_interval_mm_per_s": [
+      0.00161,
+      0.00161
+     ]
+    }
+   ],
+   "observed_strip_count": 5,
+   "unsupported_strip_count": 1,
+   "strip_sum_interval_mm2_per_s": [
+    -29.42754,
+    47.57246
+   ]
+  },
+  "ports": {
+   "left_native_column": 86,
+   "top_native_row": 36,
+   "bottom_native_row": 120,
+   "port_band_width_px": 7,
+   "port_strip_width_mm": 0.875,
+   "left_strips": [
+    {
+     "role": "left",
+     "band": 1,
+     "native_x": 86,
+     "native_y": 42,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 2,
+     "native_x": 86,
+     "native_y": 56,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 3,
+     "native_x": 86,
+     "native_y": 70,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 4,
+     "native_x": 86,
+     "native_y": 84,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 5,
+     "native_x": 86,
+     "native_y": 98,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 6,
+     "native_x": 86,
+     "native_y": 112,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    }
+   ],
+   "top_strips": [
+    {
+     "role": "top",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 36,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "top",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 36,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "top",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 36,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.5454545454545454,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "top",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.02183,
+     "signed_flux_mm2_per_s": 0.0191,
+     "velocity_interval_mm_per_s": [
+      0.02183,
+      0.02183
+     ]
+    },
+    {
+     "role": "top",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.10497,
+     "signed_flux_mm2_per_s": 0.09185,
+     "velocity_interval_mm_per_s": [
+      0.10497,
+      0.10497
+     ]
+    },
+    {
+     "role": "top",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.09196,
+     "signed_flux_mm2_per_s": 0.08047,
+     "velocity_interval_mm_per_s": [
+      0.09196,
+      0.09196
+     ]
+    },
+    {
+     "role": "top",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.00702,
+     "signed_flux_mm2_per_s": 0.00614,
+     "velocity_interval_mm_per_s": [
+      0.00702,
+      0.00702
+     ]
+    }
+   ],
+   "bottom_strips": [
+    {
+     "role": "bottom",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 120,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "bottom",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 120,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "bottom",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 120,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.5454545454545454,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "bottom",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.0441,
+     "signed_flux_mm2_per_s": 0.03859,
+     "velocity_interval_mm_per_s": [
+      0.0441,
+      0.0441
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.05268,
+     "signed_flux_mm2_per_s": 0.0461,
+     "velocity_interval_mm_per_s": [
+      0.05268,
+      0.05268
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.00496,
+     "signed_flux_mm2_per_s": 0.00434,
+     "velocity_interval_mm_per_s": [
+      0.00496,
+      0.00496
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.05275,
+     "signed_flux_mm2_per_s": 0.04616,
+     "velocity_interval_mm_per_s": [
+      0.05275,
+      0.05275
+     ]
+    }
+   ],
+   "balance": {
+    "all_ports_complete": false,
+    "missing_port_bands": [
+     {
+      "port": "left",
+      "band": 1,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 2,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 3,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 4,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 5,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 6,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "top",
+      "band": 1,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "top",
+      "band": 2,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "top",
+      "band": 3,
+      "status": "missing original support"
+     },
+     {
+      "port": "bottom",
+      "band": 1,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "bottom",
+      "band": 2,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "bottom",
+      "band": 3,
+      "status": "missing original support"
+     }
+    ]
+   }
+  },
+  "findings": {
+   "net_target_interval_mm2_per_s": [
+    -29.42754,
+    47.57246
+   ],
+   "return_flow_interval_mm2_per_s": [
+    17.35831,
+    55.85831
+   ],
+   "return_flow_limit_mm2_per_s": 62.0,
+   "direction": "indeterminate",
+   "signed_purposes": [
+    "return_flow_limit"
+   ],
+   "actual_side_flow_bands": [],
+   "conflicting_evidence": [],
+   "deficits_for_next_shift": [
+    "section_direction: read all left, top and bottom port bands on one original pair to apply the box balance."
+   ],
+   "reopen_receipt": {
+    "reopened_against": [],
+    "verdict": "no prior commitment supplied"
+   }
+  }
+ },
+ "W16": {
+  "layout": {
+   "aperture_left_px": 81,
+   "aperture_right_exclusive_px": 138,
+   "aperture_width_px": 57,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120
+  },
+  "original_evidence": {
+   "first_original_name": "W16-A.png",
+   "first_support_name": "W16-A-support.png",
+   "first_original_sha256": "ed27dd641d5f36748fbd14ab50691433d8cd02dc42438f19818d5cb5ea754e3b",
+   "first_support_sha256": "053e730f76363be544057670f5ea5182973bf1ac92475856e0c681bd80874b20",
+   "second_original_name": "W16-B.png",
+   "second_original_sha256": "5bc5eeebf99fa6bcf7afb100f9319e4c598b1308a4acd020870d01ff61ff72d5",
+   "photographed_pair": 16,
+   "measured_interval_s": 0.01875,
+   "mm_per_native_pixel": 0.125
+  },
+  "window_settings": {
+   "window_radius_px": 5,
+   "maximum_shift_px": 6,
+   "minimum_support": 0.83
+  },
+  "target_section": {
+   "native_column": 135,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120,
+   "band_height_px": 14,
+   "strip_width_mm": 1.75,
+   "hidden_speed_limits_mm_per_s": [
+    -22.0,
+    22.0
+   ],
+   "strips": [
+    {
+     "role": "target",
+     "band": 1,
+     "native_x": 135,
+     "native_y": 42,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.4628099173553719,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 2,
+     "native_x": 135,
+     "native_y": 56,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7272727272727273,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 3,
+     "native_x": 135,
+     "native_y": 70,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 9.93094,
+     "signed_flux_mm2_per_s": 17.37915,
+     "velocity_interval_mm_per_s": [
+      9.93094,
+      9.93094
+     ]
+    },
+    {
+     "role": "target",
+     "band": 4,
+     "native_x": 135,
+     "native_y": 84,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -10.10467,
+     "signed_flux_mm2_per_s": -17.68318,
+     "velocity_interval_mm_per_s": [
+      -10.10467,
+      -10.10467
+     ]
+    },
+    {
+     "role": "target",
+     "band": 5,
+     "native_x": 135,
+     "native_y": 98,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7272727272727273,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 6,
+     "native_x": 135,
+     "native_y": 112,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7272727272727273,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    }
+   ],
+   "observed_strip_count": 2,
+   "unsupported_strip_count": 4,
+   "strip_sum_interval_mm2_per_s": [
+    -154.30403,
+    153.69597
+   ]
+  },
+  "ports": {
+   "left_native_column": 86,
+   "top_native_row": 36,
+   "bottom_native_row": 120,
+   "port_band_width_px": 7,
+   "port_strip_width_mm": 0.875,
+   "left_strips": [
+    {
+     "role": "left",
+     "band": 1,
+     "native_x": 86,
+     "native_y": 42,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 9.654,
+     "signed_flux_mm2_per_s": 16.89449,
+     "velocity_interval_mm_per_s": [
+      9.654,
+      9.654
+     ]
+    },
+    {
+     "role": "left",
+     "band": 2,
+     "native_x": 86,
+     "native_y": 56,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 5.43424,
+     "signed_flux_mm2_per_s": 9.50991,
+     "velocity_interval_mm_per_s": [
+      5.43424,
+      5.43424
+     ]
+    },
+    {
+     "role": "left",
+     "band": 3,
+     "native_x": 86,
+     "native_y": 70,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 10.50043,
+     "signed_flux_mm2_per_s": 18.37574,
+     "velocity_interval_mm_per_s": [
+      10.50043,
+      10.50043
+     ]
+    },
+    {
+     "role": "left",
+     "band": 4,
+     "native_x": 86,
+     "native_y": 84,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -9.98491,
+     "signed_flux_mm2_per_s": -17.47359,
+     "velocity_interval_mm_per_s": [
+      -9.98491,
+      -9.98491
+     ]
+    },
+    {
+     "role": "left",
+     "band": 5,
+     "native_x": 86,
+     "native_y": 98,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 0.0277,
+     "signed_flux_mm2_per_s": 0.04847,
+     "velocity_interval_mm_per_s": [
+      0.0277,
+      0.0277
+     ]
+    },
+    {
+     "role": "left",
+     "band": 6,
+     "native_x": 86,
+     "native_y": 112,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 0.26714,
+     "signed_flux_mm2_per_s": 0.4675,
+     "velocity_interval_mm_per_s": [
+      0.26714,
+      0.26714
+     ]
+    }
+   ],
+   "top_strips": [
+    {
+     "role": "top",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.10693,
+     "signed_flux_mm2_per_s": 0.09356,
+     "velocity_interval_mm_per_s": [
+      0.10693,
+      0.10693
+     ]
+    },
+    {
+     "role": "top",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.1683,
+     "signed_flux_mm2_per_s": -0.14726,
+     "velocity_interval_mm_per_s": [
+      -0.1683,
+      -0.1683
+     ]
+    },
+    {
+     "role": "top",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.23231,
+     "signed_flux_mm2_per_s": -0.20327,
+     "velocity_interval_mm_per_s": [
+      -0.23231,
+      -0.23231
+     ]
+    },
+    {
+     "role": "top",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.26095,
+     "signed_flux_mm2_per_s": 0.22833,
+     "velocity_interval_mm_per_s": [
+      0.26095,
+      0.26095
+     ]
+    },
+    {
+     "role": "top",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.60178,
+     "signed_flux_mm2_per_s": -0.52655,
+     "velocity_interval_mm_per_s": [
+      -0.60178,
+      -0.60178
+     ]
+    },
+    {
+     "role": "top",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.10127,
+     "signed_flux_mm2_per_s": 0.08861,
+     "velocity_interval_mm_per_s": [
+      0.10127,
+      0.10127
+     ]
+    },
+    {
+     "role": "top",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.10949,
+     "signed_flux_mm2_per_s": 0.0958,
+     "velocity_interval_mm_per_s": [
+      0.10949,
+      0.10949
+     ]
+    }
+   ],
+   "bottom_strips": [
+    {
+     "role": "bottom",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.0234,
+     "signed_flux_mm2_per_s": -0.02047,
+     "velocity_interval_mm_per_s": [
+      -0.0234,
+      -0.0234
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.05384,
+     "signed_flux_mm2_per_s": -0.04711,
+     "velocity_interval_mm_per_s": [
+      -0.05384,
+      -0.05384
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.11686,
+     "signed_flux_mm2_per_s": 0.10225,
+     "velocity_interval_mm_per_s": [
+      0.11686,
+      0.11686
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.53719,
+     "signed_flux_mm2_per_s": 0.47004,
+     "velocity_interval_mm_per_s": [
+      0.53719,
+      0.53719
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.02264,
+     "signed_flux_mm2_per_s": -0.01981,
+     "velocity_interval_mm_per_s": [
+      -0.02264,
+      -0.02264
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.05746,
+     "signed_flux_mm2_per_s": 0.05028,
+     "velocity_interval_mm_per_s": [
+      0.05746,
+      0.05746
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.05071,
+     "signed_flux_mm2_per_s": 0.04437,
+     "velocity_interval_mm_per_s": [
+      0.05071,
+      0.05071
+     ]
+    }
+   ],
+   "balance": {
+    "left_rightward_flux_mm2_per_s": 27.82252,
+    "top_downward_flux_mm2_per_s": -0.37078,
+    "bottom_downward_flux_mm2_per_s": 0.57955,
+    "box_balance_mm2_per_s": 26.87219,
+    "certified_residual_mm2_per_s": 4.0,
+    "net_target_interval_mm2_per_s": [
+     22.87219,
+     30.87219
+    ],
+    "all_ports_complete": true
+   }
+  },
+  "findings": {
+   "net_target_interval_mm2_per_s": [
+    22.87219,
+    30.87219
+   ],
+   "return_flow_interval_mm2_per_s": [
+    17.68318,
+    171.68318
+   ],
+   "return_flow_limit_mm2_per_s": 62.0,
+   "direction": "positive",
+   "signed_purposes": [
+    "section_direction"
+   ],
+   "actual_side_flow_bands": [
+    {
+     "port": "top",
+     "band": 5,
+     "normal_flux_mm2_per_s": -0.52655
+    }
+   ],
+   "conflicting_evidence": [],
+   "deficits_for_next_shift": [
+    "return_flow_limit: return upper bound 171.683 mm^2/s exceeds 62.0; 4 target strip(s) need an observed negative-velocity bound."
+   ],
+   "reopen_receipt": {
+    "reopened_against": [],
+    "verdict": "no prior commitment supplied"
+   }
+  }
+ },
+ "E17": {
+  "layout": {
+   "aperture_left_px": 103,
+   "aperture_right_exclusive_px": 160,
+   "aperture_width_px": 57,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120
+  },
+  "original_evidence": {
+   "first_original_name": "E17-A.png",
+   "first_support_name": "E17-A-support.png",
+   "first_original_sha256": "7f65b937679e39267f0ae623379ded57b4dd4495406ce14e982a5a7f9acaf46a",
+   "first_support_sha256": "e3e0d41410062302b58c4e73bff2cef97e58fcd4bce8cba7ff085a2d36288cc4",
+   "second_original_name": "E17-B.png",
+   "second_original_sha256": "fbda79e4b53967bfae69a7cfa28ced6cf0a35243f1fb850e213d38b5e7de09be",
+   "photographed_pair": 17,
+   "measured_interval_s": 0.01875,
+   "mm_per_native_pixel": 0.125
+  },
+  "window_settings": {
+   "window_radius_px": 5,
+   "maximum_shift_px": 6,
+   "minimum_support": 0.83
+  },
+  "target_section": {
+   "native_column": 135,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120,
+   "band_height_px": 14,
+   "strip_width_mm": 1.75,
+   "hidden_speed_limits_mm_per_s": [
+    -22.0,
+    22.0
+   ],
+   "strips": [
+    {
+     "role": "target",
+     "band": 1,
+     "native_x": 135,
+     "native_y": 42,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.6363636363636364,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 2,
+     "native_x": 135,
+     "native_y": 56,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 5.36301,
+     "signed_flux_mm2_per_s": 9.38527,
+     "velocity_interval_mm_per_s": [
+      5.36301,
+      5.36301
+     ]
+    },
+    {
+     "role": "target",
+     "band": 3,
+     "native_x": 135,
+     "native_y": 70,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 9.93094,
+     "signed_flux_mm2_per_s": 17.37915,
+     "velocity_interval_mm_per_s": [
+      9.93094,
+      9.93094
+     ]
+    },
+    {
+     "role": "target",
+     "band": 4,
+     "native_x": 135,
+     "native_y": 84,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -10.10467,
+     "signed_flux_mm2_per_s": -17.68318,
+     "velocity_interval_mm_per_s": [
+      -10.10467,
+      -10.10467
+     ]
+    },
+    {
+     "role": "target",
+     "band": 5,
+     "native_x": 135,
+     "native_y": 98,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 0.02066,
+     "signed_flux_mm2_per_s": 0.03616,
+     "velocity_interval_mm_per_s": [
+      0.02066,
+      0.02066
+     ]
+    },
+    {
+     "role": "target",
+     "band": 6,
+     "native_x": 135,
+     "native_y": 112,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -0.00837,
+     "signed_flux_mm2_per_s": -0.01465,
+     "velocity_interval_mm_per_s": [
+      -0.00837,
+      -0.00837
+     ]
+    }
+   ],
+   "observed_strip_count": 5,
+   "unsupported_strip_count": 1,
+   "strip_sum_interval_mm2_per_s": [
+    -29.39725,
+    47.60275
+   ]
+  },
+  "ports": {
+   "left_native_column": 86,
+   "top_native_row": 36,
+   "bottom_native_row": 120,
+   "port_band_width_px": 7,
+   "port_strip_width_mm": 0.875,
+   "left_strips": [
+    {
+     "role": "left",
+     "band": 1,
+     "native_x": 86,
+     "native_y": 42,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 2,
+     "native_x": 86,
+     "native_y": 56,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 3,
+     "native_x": 86,
+     "native_y": 70,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 4,
+     "native_x": 86,
+     "native_y": 84,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 5,
+     "native_x": 86,
+     "native_y": 98,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 6,
+     "native_x": 86,
+     "native_y": 112,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    }
+   ],
+   "top_strips": [
+    {
+     "role": "top",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 36,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "top",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 36,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "top",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 36,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.5454545454545454,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "top",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.26095,
+     "signed_flux_mm2_per_s": 0.22833,
+     "velocity_interval_mm_per_s": [
+      0.26095,
+      0.26095
+     ]
+    },
+    {
+     "role": "top",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.60178,
+     "signed_flux_mm2_per_s": -0.52655,
+     "velocity_interval_mm_per_s": [
+      -0.60178,
+      -0.60178
+     ]
+    },
+    {
+     "role": "top",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.10127,
+     "signed_flux_mm2_per_s": 0.08861,
+     "velocity_interval_mm_per_s": [
+      0.10127,
+      0.10127
+     ]
+    },
+    {
+     "role": "top",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.10949,
+     "signed_flux_mm2_per_s": 0.0958,
+     "velocity_interval_mm_per_s": [
+      0.10949,
+      0.10949
+     ]
+    }
+   ],
+   "bottom_strips": [
+    {
+     "role": "bottom",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 120,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "bottom",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 120,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "bottom",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 120,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.5454545454545454,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "bottom",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.53719,
+     "signed_flux_mm2_per_s": 0.47004,
+     "velocity_interval_mm_per_s": [
+      0.53719,
+      0.53719
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.02264,
+     "signed_flux_mm2_per_s": -0.01981,
+     "velocity_interval_mm_per_s": [
+      -0.02264,
+      -0.02264
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.05746,
+     "signed_flux_mm2_per_s": 0.05028,
+     "velocity_interval_mm_per_s": [
+      0.05746,
+      0.05746
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.05071,
+     "signed_flux_mm2_per_s": 0.04437,
+     "velocity_interval_mm_per_s": [
+      0.05071,
+      0.05071
+     ]
+    }
+   ],
+   "balance": {
+    "all_ports_complete": false,
+    "missing_port_bands": [
+     {
+      "port": "left",
+      "band": 1,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 2,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 3,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 4,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 5,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 6,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "top",
+      "band": 1,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "top",
+      "band": 2,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "top",
+      "band": 3,
+      "status": "missing original support"
+     },
+     {
+      "port": "bottom",
+      "band": 1,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "bottom",
+      "band": 2,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "bottom",
+      "band": 3,
+      "status": "missing original support"
+     }
+    ]
+   }
+  },
+  "findings": {
+   "net_target_interval_mm2_per_s": [
+    -29.39725,
+    47.60275
+   ],
+   "return_flow_interval_mm2_per_s": [
+    17.69783,
+    56.19783
+   ],
+   "return_flow_limit_mm2_per_s": 62.0,
+   "direction": "indeterminate",
+   "signed_purposes": [
+    "return_flow_limit"
+   ],
+   "actual_side_flow_bands": [
+    {
+     "port": "top",
+     "band": 5,
+     "normal_flux_mm2_per_s": -0.52655
+    }
+   ],
+   "conflicting_evidence": [],
+   "deficits_for_next_shift": [
+    "section_direction: read all left, top and bottom port bands on one original pair to apply the box balance."
+   ],
+   "reopen_receipt": {
+    "reopened_against": [],
+    "verdict": "no prior commitment supplied"
+   }
+  }
+ },
+ "W18": {
+  "layout": {
+   "aperture_left_px": 81,
+   "aperture_right_exclusive_px": 138,
+   "aperture_width_px": 57,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120
+  },
+  "original_evidence": {
+   "first_original_name": "W18-A.png",
+   "first_support_name": "W18-A-support.png",
+   "first_original_sha256": "4d487789d265bbf1c437b9e099b96bfad073f515e23a616443eb309129b18642",
+   "first_support_sha256": "053e730f76363be544057670f5ea5182973bf1ac92475856e0c681bd80874b20",
+   "second_original_name": "W18-B.png",
+   "second_original_sha256": "985674eea386d694a9ef2996dec1d1a14e13d6584d7460d5ba19204470f1d527",
+   "photographed_pair": 18,
+   "measured_interval_s": 0.025,
+   "mm_per_native_pixel": 0.125
+  },
+  "window_settings": {
+   "window_radius_px": 5,
+   "maximum_shift_px": 6,
+   "minimum_support": 0.83
+  },
+  "target_section": {
+   "native_column": 135,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120,
+   "band_height_px": 14,
+   "strip_width_mm": 1.75,
+   "hidden_speed_limits_mm_per_s": [
+    -22.0,
+    22.0
+   ],
+   "strips": [
+    {
+     "role": "target",
+     "band": 1,
+     "native_x": 135,
+     "native_y": 42,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.4628099173553719,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 2,
+     "native_x": 135,
+     "native_y": 56,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7272727272727273,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 3,
+     "native_x": 135,
+     "native_y": 70,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 10.03153,
+     "signed_flux_mm2_per_s": 17.55518,
+     "velocity_interval_mm_per_s": [
+      10.03153,
+      10.03153
+     ]
+    },
+    {
+     "role": "target",
+     "band": 4,
+     "native_x": 135,
+     "native_y": 84,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -9.95423,
+     "signed_flux_mm2_per_s": -17.41991,
+     "velocity_interval_mm_per_s": [
+      -9.95423,
+      -9.95423
+     ]
+    },
+    {
+     "role": "target",
+     "band": 5,
+     "native_x": 135,
+     "native_y": 98,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7272727272727273,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 6,
+     "native_x": 135,
+     "native_y": 112,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7272727272727273,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    }
+   ],
+   "observed_strip_count": 2,
+   "unsupported_strip_count": 4,
+   "strip_sum_interval_mm2_per_s": [
+    -153.86473,
+    154.13527
+   ]
+  },
+  "ports": {
+   "left_native_column": 86,
+   "top_native_row": 36,
+   "bottom_native_row": 120,
+   "port_band_width_px": 7,
+   "port_strip_width_mm": 0.875,
+   "left_strips": [
+    {
+     "role": "left",
+     "band": 1,
+     "native_x": 86,
+     "native_y": 42,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 10.00433,
+     "signed_flux_mm2_per_s": 17.50758,
+     "velocity_interval_mm_per_s": [
+      10.00433,
+      10.00433
+     ]
+    },
+    {
+     "role": "left",
+     "band": 2,
+     "native_x": 86,
+     "native_y": 56,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 4.87126,
+     "signed_flux_mm2_per_s": 8.52471,
+     "velocity_interval_mm_per_s": [
+      4.87126,
+      4.87126
+     ]
+    },
+    {
+     "role": "left",
+     "band": 3,
+     "native_x": 86,
+     "native_y": 70,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 9.99333,
+     "signed_flux_mm2_per_s": 17.48833,
+     "velocity_interval_mm_per_s": [
+      9.99333,
+      9.99333
+     ]
+    },
+    {
+     "role": "left",
+     "band": 4,
+     "native_x": 86,
+     "native_y": 84,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -10.01515,
+     "signed_flux_mm2_per_s": -17.52651,
+     "velocity_interval_mm_per_s": [
+      -10.01515,
+      -10.01515
+     ]
+    },
+    {
+     "role": "left",
+     "band": 5,
+     "native_x": 86,
+     "native_y": 98,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -0.05519,
+     "signed_flux_mm2_per_s": -0.09658,
+     "velocity_interval_mm_per_s": [
+      -0.05519,
+      -0.05519
+     ]
+    },
+    {
+     "role": "left",
+     "band": 6,
+     "native_x": 86,
+     "native_y": 112,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -0.07938,
+     "signed_flux_mm2_per_s": -0.13891,
+     "velocity_interval_mm_per_s": [
+      -0.07938,
+      -0.07938
+     ]
+    }
+   ],
+   "top_strips": [
+    {
+     "role": "top",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.44646,
+     "signed_flux_mm2_per_s": -0.39065,
+     "velocity_interval_mm_per_s": [
+      -0.44646,
+      -0.44646
+     ]
+    },
+    {
+     "role": "top",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -1.39429,
+     "signed_flux_mm2_per_s": -1.22,
+     "velocity_interval_mm_per_s": [
+      -1.39429,
+      -1.39429
+     ]
+    },
+    {
+     "role": "top",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -22.81746,
+     "signed_flux_mm2_per_s": -19.96528,
+     "velocity_interval_mm_per_s": [
+      -22.81746,
+      -22.81746
+     ]
+    },
+    {
+     "role": "top",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -23.94268,
+     "signed_flux_mm2_per_s": -20.94985,
+     "velocity_interval_mm_per_s": [
+      -23.94268,
+      -23.94268
+     ]
+    },
+    {
+     "role": "top",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -17.59964,
+     "signed_flux_mm2_per_s": -15.39968,
+     "velocity_interval_mm_per_s": [
+      -17.59964,
+      -17.59964
+     ]
+    },
+    {
+     "role": "top",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -8.04922,
+     "signed_flux_mm2_per_s": -7.04307,
+     "velocity_interval_mm_per_s": [
+      -8.04922,
+      -8.04922
+     ]
+    },
+    {
+     "role": "top",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -2.66898,
+     "signed_flux_mm2_per_s": -2.33536,
+     "velocity_interval_mm_per_s": [
+      -2.66898,
+      -2.66898
+     ]
+    }
+   ],
+   "bottom_strips": [
+    {
+     "role": "bottom",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.12532,
+     "signed_flux_mm2_per_s": 0.10966,
+     "velocity_interval_mm_per_s": [
+      0.12532,
+      0.12532
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.0104,
+     "signed_flux_mm2_per_s": 0.0091,
+     "velocity_interval_mm_per_s": [
+      0.0104,
+      0.0104
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.04788,
+     "signed_flux_mm2_per_s": -0.0419,
+     "velocity_interval_mm_per_s": [
+      -0.04788,
+      -0.04788
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.00384,
+     "signed_flux_mm2_per_s": 0.00336,
+     "velocity_interval_mm_per_s": [
+      0.00384,
+      0.00384
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.00452,
+     "signed_flux_mm2_per_s": -0.00396,
+     "velocity_interval_mm_per_s": [
+      -0.00452,
+      -0.00452
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.04148,
+     "signed_flux_mm2_per_s": 0.0363,
+     "velocity_interval_mm_per_s": [
+      0.04148,
+      0.04148
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.11674,
+     "signed_flux_mm2_per_s": 0.10214,
+     "velocity_interval_mm_per_s": [
+      0.11674,
+      0.11674
+     ]
+    }
+   ],
+   "balance": {
+    "left_rightward_flux_mm2_per_s": 25.75862,
+    "top_downward_flux_mm2_per_s": -67.30389,
+    "bottom_downward_flux_mm2_per_s": 0.2147,
+    "box_balance_mm2_per_s": -41.75997,
+    "certified_residual_mm2_per_s": 4.0,
+    "net_target_interval_mm2_per_s": [
+     -45.75997,
+     -37.75997
+    ],
+    "all_ports_complete": true
+   }
+  },
+  "findings": {
+   "net_target_interval_mm2_per_s": [
+    -45.75997,
+    -37.75997
+   ],
+   "return_flow_interval_mm2_per_s": [
+    17.41991,
+    171.41991
+   ],
+   "return_flow_limit_mm2_per_s": 62.0,
+   "direction": "negative",
+   "signed_purposes": [
+    "section_direction"
+   ],
+   "actual_side_flow_bands": [
+    {
+     "port": "top",
+     "band": 2,
+     "normal_flux_mm2_per_s": -1.22
+    },
+    {
+     "port": "top",
+     "band": 3,
+     "normal_flux_mm2_per_s": -19.96528
+    },
+    {
+     "port": "top",
+     "band": 4,
+     "normal_flux_mm2_per_s": -20.94985
+    },
+    {
+     "port": "top",
+     "band": 5,
+     "normal_flux_mm2_per_s": -15.39968
+    },
+    {
+     "port": "top",
+     "band": 6,
+     "normal_flux_mm2_per_s": -7.04307
+    },
+    {
+     "port": "top",
+     "band": 7,
+     "normal_flux_mm2_per_s": -2.33536
+    }
+   ],
+   "conflicting_evidence": [],
+   "deficits_for_next_shift": [
+    "return_flow_limit: return upper bound 171.420 mm^2/s exceeds 62.0; 4 target strip(s) need an observed negative-velocity bound."
+   ],
+   "reopen_receipt": {
+    "reopened_against": [],
+    "verdict": "no prior commitment supplied"
+   }
+  }
+ },
+ "E19": {
+  "layout": {
+   "aperture_left_px": 103,
+   "aperture_right_exclusive_px": 160,
+   "aperture_width_px": 57,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120
+  },
+  "original_evidence": {
+   "first_original_name": "E19-A.png",
+   "first_support_name": "E19-A-support.png",
+   "first_original_sha256": "2a442a407d659f898a93b9cc82440ab0d30aee91eb63743ffa6f35e6d371718c",
+   "first_support_sha256": "e3e0d41410062302b58c4e73bff2cef97e58fcd4bce8cba7ff085a2d36288cc4",
+   "second_original_name": "E19-B.png",
+   "second_original_sha256": "fc1c48a2a6f1ed2a493b48334eb555e721bf9865e9160bd92d52be5b057316cc",
+   "photographed_pair": 19,
+   "measured_interval_s": 0.025,
+   "mm_per_native_pixel": 0.125
+  },
+  "window_settings": {
+   "window_radius_px": 5,
+   "maximum_shift_px": 6,
+   "minimum_support": 0.83
+  },
+  "target_section": {
+   "native_column": 135,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120,
+   "band_height_px": 14,
+   "strip_width_mm": 1.75,
+   "hidden_speed_limits_mm_per_s": [
+    -22.0,
+    22.0
+   ],
+   "strips": [
+    {
+     "role": "target",
+     "band": 1,
+     "native_x": 135,
+     "native_y": 42,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.6363636363636364,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 2,
+     "native_x": 135,
+     "native_y": 56,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 21.81089,
+     "signed_flux_mm2_per_s": 38.16906,
+     "velocity_interval_mm_per_s": [
+      21.81089,
+      21.81089
+     ]
+    },
+    {
+     "role": "target",
+     "band": 3,
+     "native_x": 135,
+     "native_y": 70,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 10.03518,
+     "signed_flux_mm2_per_s": 17.56156,
+     "velocity_interval_mm_per_s": [
+      10.03518,
+      10.03518
+     ]
+    },
+    {
+     "role": "target",
+     "band": 4,
+     "native_x": 135,
+     "native_y": 84,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -9.91903,
+     "signed_flux_mm2_per_s": -17.35831,
+     "velocity_interval_mm_per_s": [
+      -9.91903,
+      -9.91903
+     ]
+    },
+    {
+     "role": "target",
+     "band": 5,
+     "native_x": 135,
+     "native_y": 98,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -10.65791,
+     "signed_flux_mm2_per_s": -18.65135,
+     "velocity_interval_mm_per_s": [
+      -10.65791,
+      -10.65791
+     ]
+    },
+    {
+     "role": "target",
+     "band": 6,
+     "native_x": 135,
+     "native_y": 112,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 20.68769,
+     "signed_flux_mm2_per_s": 36.20346,
+     "velocity_interval_mm_per_s": [
+      20.68769,
+      20.68769
+     ]
+    }
+   ],
+   "observed_strip_count": 5,
+   "unsupported_strip_count": 1,
+   "strip_sum_interval_mm2_per_s": [
+    17.42442,
+    94.42442
+   ]
+  },
+  "ports": {
+   "left_native_column": 86,
+   "top_native_row": 36,
+   "bottom_native_row": 120,
+   "port_band_width_px": 7,
+   "port_strip_width_mm": 0.875,
+   "left_strips": [
+    {
+     "role": "left",
+     "band": 1,
+     "native_x": 86,
+     "native_y": 42,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 2,
+     "native_x": 86,
+     "native_y": 56,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 3,
+     "native_x": 86,
+     "native_y": 70,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 4,
+     "native_x": 86,
+     "native_y": 84,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 5,
+     "native_x": 86,
+     "native_y": 98,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "left",
+     "band": 6,
+     "native_x": 86,
+     "native_y": 112,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    }
+   ],
+   "top_strips": [
+    {
+     "role": "top",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 36,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "top",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 36,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "top",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 36,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.5454545454545454,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "top",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 1.88473,
+     "signed_flux_mm2_per_s": 1.64914,
+     "velocity_interval_mm_per_s": [
+      1.88473,
+      1.88473
+     ]
+    },
+    {
+     "role": "top",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.88679,
+     "signed_flux_mm2_per_s": 0.77594,
+     "velocity_interval_mm_per_s": [
+      0.88679,
+      0.88679
+     ]
+    },
+    {
+     "role": "top",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.53546,
+     "signed_flux_mm2_per_s": 0.46852,
+     "velocity_interval_mm_per_s": [
+      0.53546,
+      0.53546
+     ]
+    },
+    {
+     "role": "top",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.08422,
+     "signed_flux_mm2_per_s": 0.07369,
+     "velocity_interval_mm_per_s": [
+      0.08422,
+      0.08422
+     ]
+    }
+   ],
+   "bottom_strips": [
+    {
+     "role": "bottom",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 120,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "bottom",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 120,
+     "qualified": false,
+     "status": "outside adopted optical window",
+     "best_common_support": null,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "bottom",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 120,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.5454545454545454,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "bottom",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 1.29703,
+     "signed_flux_mm2_per_s": 1.13491,
+     "velocity_interval_mm_per_s": [
+      1.29703,
+      1.29703
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.60533,
+     "signed_flux_mm2_per_s": 0.52966,
+     "velocity_interval_mm_per_s": [
+      0.60533,
+      0.60533
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.06737,
+     "signed_flux_mm2_per_s": 0.05895,
+     "velocity_interval_mm_per_s": [
+      0.06737,
+      0.06737
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.03274,
+     "signed_flux_mm2_per_s": 0.02865,
+     "velocity_interval_mm_per_s": [
+      0.03274,
+      0.03274
+     ]
+    }
+   ],
+   "balance": {
+    "all_ports_complete": false,
+    "missing_port_bands": [
+     {
+      "port": "left",
+      "band": 1,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 2,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 3,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 4,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 5,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "left",
+      "band": 6,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "top",
+      "band": 1,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "top",
+      "band": 2,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "top",
+      "band": 3,
+      "status": "missing original support"
+     },
+     {
+      "port": "bottom",
+      "band": 1,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "bottom",
+      "band": 2,
+      "status": "outside adopted optical window"
+     },
+     {
+      "port": "bottom",
+      "band": 3,
+      "status": "missing original support"
+     }
+    ]
+   }
+  },
+  "findings": {
+   "net_target_interval_mm2_per_s": [
+    17.42442,
+    94.42442
+   ],
+   "return_flow_interval_mm2_per_s": [
+    36.00966,
+    74.50966
+   ],
+   "return_flow_limit_mm2_per_s": 62.0,
+   "direction": "positive",
+   "signed_purposes": [
+    "section_direction"
+   ],
+   "actual_side_flow_bands": [
+    {
+     "port": "top",
+     "band": 4,
+     "normal_flux_mm2_per_s": 1.64914
+    },
+    {
+     "port": "top",
+     "band": 5,
+     "normal_flux_mm2_per_s": 0.77594
+    },
+    {
+     "port": "bottom",
+     "band": 4,
+     "normal_flux_mm2_per_s": 1.13491
+    },
+    {
+     "port": "bottom",
+     "band": 5,
+     "normal_flux_mm2_per_s": 0.52966
+    }
+   ],
+   "conflicting_evidence": [],
+   "deficits_for_next_shift": [
+    "return_flow_limit: return upper bound 74.510 mm^2/s exceeds 62.0; 1 target strip(s) need an observed negative-velocity bound."
+   ],
+   "reopen_receipt": {
+    "reopened_against": [],
+    "verdict": "no prior commitment supplied"
+   }
+  }
+ },
+ "W21": {
+  "layout": {
+   "aperture_left_px": 81,
+   "aperture_right_exclusive_px": 138,
+   "aperture_width_px": 57,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120
+  },
+  "original_evidence": {
+   "first_original_name": "W21-A.png",
+   "first_support_name": "W21-A-support.png",
+   "first_original_sha256": "ee837cec3f0e1638afa0b09cb788b24413bb2f1dad54693b24d1b136466be1ed",
+   "first_support_sha256": "9500e435fcde4ca704a926ff7a89a4eba51d0e2bf27d4ba030a027c2c771bb45",
+   "second_original_name": "W21-B.png",
+   "second_original_sha256": "d6363ded3b5c6afb9acd28fb98ca9133c514e41dc9539f5c82bdcfe602c0582a",
+   "photographed_pair": 21,
+   "measured_interval_s": 0.025,
+   "mm_per_native_pixel": 0.125
+  },
+  "window_settings": {
+   "window_radius_px": 5,
+   "maximum_shift_px": 6,
+   "minimum_support": 0.83
+  },
+  "target_section": {
+   "native_column": 135,
+   "first_row_px": 36,
+   "last_row_exclusive_px": 120,
+   "band_height_px": 14,
+   "strip_width_mm": 1.75,
+   "hidden_speed_limits_mm_per_s": [
+    -22.0,
+    22.0
+   ],
+   "strips": [
+    {
+     "role": "target",
+     "band": 1,
+     "native_x": 135,
+     "native_y": 42,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.4628099173553719,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 2,
+     "native_x": 135,
+     "native_y": 56,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7272727272727273,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 3,
+     "native_x": 135,
+     "native_y": 70,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 10.03153,
+     "signed_flux_mm2_per_s": 17.55518,
+     "velocity_interval_mm_per_s": [
+      10.03153,
+      10.03153
+     ]
+    },
+    {
+     "role": "target",
+     "band": 4,
+     "native_x": 135,
+     "native_y": 84,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -9.95423,
+     "signed_flux_mm2_per_s": -17.41991,
+     "velocity_interval_mm_per_s": [
+      -9.95423,
+      -9.95423
+     ]
+    },
+    {
+     "role": "target",
+     "band": 5,
+     "native_x": 135,
+     "native_y": 98,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7272727272727273,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    },
+    {
+     "role": "target",
+     "band": 6,
+     "native_x": 135,
+     "native_y": 112,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7272727272727273,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": [
+      -22.0,
+      22.0
+     ]
+    }
+   ],
+   "observed_strip_count": 2,
+   "unsupported_strip_count": 4,
+   "strip_sum_interval_mm2_per_s": [
+    -153.86473,
+    154.13527
+   ]
+  },
+  "ports": {
+   "left_native_column": 86,
+   "top_native_row": 36,
+   "bottom_native_row": 120,
+   "port_band_width_px": 7,
+   "port_strip_width_mm": 0.875,
+   "left_strips": [
+    {
+     "role": "left",
+     "band": 1,
+     "native_x": 86,
+     "native_y": 42,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 10.00433,
+     "signed_flux_mm2_per_s": 17.50758,
+     "velocity_interval_mm_per_s": [
+      10.00433,
+      10.00433
+     ]
+    },
+    {
+     "role": "left",
+     "band": 2,
+     "native_x": 86,
+     "native_y": 56,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 4.87126,
+     "signed_flux_mm2_per_s": 8.52471,
+     "velocity_interval_mm_per_s": [
+      4.87126,
+      4.87126
+     ]
+    },
+    {
+     "role": "left",
+     "band": 3,
+     "native_x": 86,
+     "native_y": 70,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": 9.99333,
+     "signed_flux_mm2_per_s": 17.48833,
+     "velocity_interval_mm_per_s": [
+      9.99333,
+      9.99333
+     ]
+    },
+    {
+     "role": "left",
+     "band": 4,
+     "native_x": 86,
+     "native_y": 84,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -10.01515,
+     "signed_flux_mm2_per_s": -17.52651,
+     "velocity_interval_mm_per_s": [
+      -10.01515,
+      -10.01515
+     ]
+    },
+    {
+     "role": "left",
+     "band": 5,
+     "native_x": 86,
+     "native_y": 98,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -0.05519,
+     "signed_flux_mm2_per_s": -0.09658,
+     "velocity_interval_mm_per_s": [
+      -0.05519,
+      -0.05519
+     ]
+    },
+    {
+     "role": "left",
+     "band": 6,
+     "native_x": 86,
+     "native_y": 112,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 1.75,
+     "velocity_mm_per_s": -0.07938,
+     "signed_flux_mm2_per_s": -0.13891,
+     "velocity_interval_mm_per_s": [
+      -0.07938,
+      -0.07938
+     ]
+    }
+   ],
+   "top_strips": [
+    {
+     "role": "top",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.44646,
+     "signed_flux_mm2_per_s": -0.39065,
+     "velocity_interval_mm_per_s": [
+      -0.44646,
+      -0.44646
+     ]
+    },
+    {
+     "role": "top",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -1.39429,
+     "signed_flux_mm2_per_s": -1.22,
+     "velocity_interval_mm_per_s": [
+      -1.39429,
+      -1.39429
+     ]
+    },
+    {
+     "role": "top",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 36,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7768595041322314,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "top",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 36,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.3305785123966942,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "top",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 36,
+     "qualified": false,
+     "status": "missing original support",
+     "best_common_support": 0.7768595041322314,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": null,
+     "signed_flux_mm2_per_s": null,
+     "velocity_interval_mm_per_s": null
+    },
+    {
+     "role": "top",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -8.04922,
+     "signed_flux_mm2_per_s": -7.04307,
+     "velocity_interval_mm_per_s": [
+      -8.04922,
+      -8.04922
+     ]
+    },
+    {
+     "role": "top",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 36,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -2.66898,
+     "signed_flux_mm2_per_s": -2.33536,
+     "velocity_interval_mm_per_s": [
+      -2.66898,
+      -2.66898
+     ]
+    }
+   ],
+   "bottom_strips": [
+    {
+     "role": "bottom",
+     "band": 1,
+     "native_x": 89,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.12532,
+     "signed_flux_mm2_per_s": 0.10966,
+     "velocity_interval_mm_per_s": [
+      0.12532,
+      0.12532
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 2,
+     "native_x": 96,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.0104,
+     "signed_flux_mm2_per_s": 0.0091,
+     "velocity_interval_mm_per_s": [
+      0.0104,
+      0.0104
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 3,
+     "native_x": 103,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.04788,
+     "signed_flux_mm2_per_s": -0.0419,
+     "velocity_interval_mm_per_s": [
+      -0.04788,
+      -0.04788
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 4,
+     "native_x": 110,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.00384,
+     "signed_flux_mm2_per_s": 0.00336,
+     "velocity_interval_mm_per_s": [
+      0.00384,
+      0.00384
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 5,
+     "native_x": 117,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": -0.00452,
+     "signed_flux_mm2_per_s": -0.00396,
+     "velocity_interval_mm_per_s": [
+      -0.00452,
+      -0.00452
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 6,
+     "native_x": 124,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.04148,
+     "signed_flux_mm2_per_s": 0.0363,
+     "velocity_interval_mm_per_s": [
+      0.04148,
+      0.04148
+     ]
+    },
+    {
+     "role": "bottom",
+     "band": 7,
+     "native_x": 131,
+     "native_y": 120,
+     "qualified": true,
+     "status": "measured",
+     "best_common_support": 1.0,
+     "strip_width_mm": 0.875,
+     "velocity_mm_per_s": 0.11674,
+     "signed_flux_mm2_per_s": 0.10214,
+     "velocity_interval_mm_per_s": [
+      0.11674,
+      0.11674
+     ]
+    }
+   ],
+   "balance": {
+    "all_ports_complete": false,
+    "missing_port_bands": [
+     {
+      "port": "top",
+      "band": 3,
+      "status": "missing original support"
+     },
+     {
+      "port": "top",
+      "band": 4,
+      "status": "missing original support"
+     },
+     {
+      "port": "top",
+      "band": 5,
+      "status": "missing original support"
+     }
+    ]
+   }
+  },
+  "findings": {
+   "net_target_interval_mm2_per_s": [
+    -153.86473,
+    154.13527
+   ],
+   "return_flow_interval_mm2_per_s": [
+    17.41991,
+    171.41991
+   ],
+   "return_flow_limit_mm2_per_s": 62.0,
+   "direction": "indeterminate",
+   "signed_purposes": [],
+   "actual_side_flow_bands": [
+    {
+     "port": "top",
+     "band": 2,
+     "normal_flux_mm2_per_s": -1.22
+    },
+    {
+     "port": "top",
+     "band": 6,
+     "normal_flux_mm2_per_s": -7.04307
+    },
+    {
+     "port": "top",
+     "band": 7,
+     "normal_flux_mm2_per_s": -2.33536
+    }
+   ],
+   "conflicting_evidence": [],
+   "deficits_for_next_shift": [
+    "section_direction: read all left, top and bottom port bands on one original pair to apply the box balance.",
+    "return_flow_limit: return upper bound 171.420 mm^2/s exceeds 62.0; 4 target strip(s) need an observed negative-velocity bound."
+   ],
+   "reopen_receipt": {
+    "reopened_against": [],
+    "verdict": "no prior commitment supplied"
+   }
+  }
+ }
+}

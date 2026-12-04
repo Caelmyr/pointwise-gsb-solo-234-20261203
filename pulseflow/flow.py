@@ -6,6 +6,7 @@ from math import hypot
 import numpy as np
 from scipy.ndimage import label
 
+from .aperture import aperture_ticket
 from .field import Analysis, Pair, detector_arrays, measure_grid, placed_plane, sample_region, vector_at
 from .values import InputError, integer, value_range
 
@@ -38,6 +39,34 @@ def channel_profile(first,second,options):
 
 
 def section_flux(first,second,options):
+    if options.get("aperture_left_px") is not None or options.get("aperture_width_px") is not None:
+        ticket, arrays = aperture_ticket(first, second, options)
+        findings = ticket["findings"]
+        flat_strips = []
+        for role, key in (("target", "target_section"), ("left", "ports"), ("top", "ports"), ("bottom", "ports")):
+            group = ticket[key]
+            rows = group["strips"] if key == "target_section" else group[f"{role}_strips"]
+            for row in rows:
+                flat_strips.append({**row, "port": role})
+        report = {
+            "aperture_ticket": ticket,
+            "aperture_strips": flat_strips,
+            "statistics": {
+                "photographed_pair": ticket["original_evidence"]["photographed_pair"],
+                "aperture_left_px": ticket["layout"]["aperture_left_px"],
+                "aperture_width_px": ticket["layout"]["aperture_width_px"],
+                "net_target_lower_mm2_per_s": findings["net_target_interval_mm2_per_s"][0],
+                "net_target_upper_mm2_per_s": findings["net_target_interval_mm2_per_s"][1],
+                "return_flow_upper_mm2_per_s": findings["return_flow_interval_mm2_per_s"][1],
+                "direction": findings["direction"],
+                "signed_purposes": ",".join(findings["signed_purposes"]) or "none",
+            },
+            "eligibility": {"eligible": bool(findings["signed_purposes"])},
+            "legend": "Forensic aperture ticket built only from the original cover of one trigger. "
+                      "Unsupported target strips retain their certified speed interval; ports are never "
+                      "combined across triggers and conflicting evidence is listed separately.",
+        }
+        return report, arrays
     pair=Pair.read(first,second,options)
     settings=Analysis.read(options)
     x,rows=section_stations(pair,options,settings)
